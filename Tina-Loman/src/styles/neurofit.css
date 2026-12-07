@@ -1204,148 +1204,240 @@
 }
 
 /* ==========================================
-   NEUROFIT — GA4 RESEARCH SHOWCASE
+   NEUROFIT — GA4 TO DESIGN OPPORTUNITIES
    ========================================== */
-
-.project-theme--neurofit .nf-ga4-showcase {
+.project-theme--neurofit .nf-analytics-visualization {
+  --ga4-observed: #5b2bce;
+  --ga4-interpreted: #7954b7;
+  --ga4-recommended: #4e7a69;
+  --ga4-limited: #b56b20;
+  padding: clamp(1.1rem, 3vw, 2rem);
+  border: 1px solid #e5e0ee;
+  border-radius: 1.1rem;
+  color: var(--nf-ink);
+  background:
+    radial-gradient(circle at 96% 0%, rgba(184, 180, 212, 0.22), transparent 34%),
+    linear-gradient(145deg, #fffdfd, #f8f5fc);
+  box-shadow: 0 0.7rem 2rem rgba(50, 40, 38, 0.06);
+}
+.project-theme--neurofit .nf-ga4-visual-header {
   display: flex;
-  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-end;
   gap: 1.5rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid #e5e0ee;
 }
-
-/* Header */
-
-.project-theme--neurofit .nf-ga4-header {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-}
-
-.project-theme--neurofit .nf-ga4-eyebrow,
-.project-theme--neurofit .nf-ga4-finding-label {
-  display: block;
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  opacity: 0.7;
-}
-
-.project-theme--neurofit .nf-ga4-header h4 {
+.project-theme--neurofit .nf-ga4-subtitle,
+.project-theme--neurofit .nf-ga4-stage-type {
   margin: 0;
-  font-size: 1.35rem;
-  line-height: 1.3;
-}
-
-.project-theme--neurofit .nf-ga4-header p {
-  margin: 0;
-  font-size: 0.8rem;
-  opacity: 0.65;
-}
-
-/* GA4 Screenshot */
-
-.project-theme--neurofit .nf-ga4-artifact {
-  margin: 0;
-}
-
-.project-theme--neurofit .nf-ga4-artifact img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 0.65rem;
-  border: 1px solid rgba(120, 120, 120, 0.18);
-}
-
-.project-theme--neurofit .nf-ga4-artifact figcaption {
-  margin-top: 0.6rem;
+  color: var(--nf-primary);
   font-size: 0.72rem;
-  line-height: 1.5;
-  opacity: 0.65;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+  text-transform: uppercase;
 }
-
-/* Findings */
-
-.project-theme--neurofit .nf-ga4-finding {
-  padding-top: 1.15rem;
-  border-top: 1px solid rgba(120, 120, 120, 0.18);
+.project-theme--neurofit .nf-ga4-visual-header h3 {
+  margin: 0.35rem 0 0;
+  color: var(--nf-ink);
+  font-size: clamp(1.35rem, 2.4vw, 1.9rem);
+  line-height: 1.2;
 }
-
-.project-theme--neurofit .nf-ga4-finding h5 {
-  margin: 0.5rem 0 0.65rem;
-  font-size: 1.05rem;
+.project-theme--neurofit .nf-ga4-period {
+  flex: 0 0 auto;
+  margin: 0;
+  color: #51465a;
+  font-size: 0.82rem;
+  text-align: right;
+}
+.project-theme--neurofit .nf-ga4-period span {
+  display: block;
+  margin-bottom: 0.2rem;
+  color: #746b79;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.project-theme--neurofit .nf-ga4-flow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.25rem 0;
+  padding: 0;
+  list-style: none;
+}
+.project-theme--neurofit .nf-ga4-flow > li {
+  position: relative;
+  min-width: 0;
+}
+.project-theme--neurofit .nf-ga4-flow > li:not(:last-child)::after {
+  position: absolute;
+  z-index: 2;
+  top: 1.13rem;
+  right: -1rem;
+  width: 1rem;
+  border-top: 1px solid #b8b4d4;
+  content: "";
+}
+.project-theme--neurofit .nf-ga4-stage,
+.project-theme--neurofit .nf-ga4-limitations,
+.project-theme--neurofit .nf-ga4-indicators {
+  height: 100%;
+  padding: 1.05rem;
+  border: 1px solid #e5e0ee;
+  border-radius: 0.85rem;
+  background: rgba(255, 255, 255, 0.9);
+}
+.project-theme--neurofit .nf-ga4-stage {
+  border-top: 3px solid var(--ga4-observed);
+}
+.project-theme--neurofit .nf-ga4-interpretation {
+  border-top-color: var(--ga4-interpreted);
+}
+.project-theme--neurofit .nf-ga4-opportunity {
+  border-top-color: var(--ga4-recommended);
+}
+.project-theme--neurofit .nf-ga4-stage-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-height: 2rem;
+  margin-bottom: 0.7rem;
+}
+.project-theme--neurofit .nf-ga4-icon {
+  display: inline-grid;
+  flex: 0 0 2rem;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--nf-primary);
+  background: #f0eafa;
+}
+.project-theme--neurofit .nf-ga4-icon svg {
+  width: 1.1rem;
+  height: 1.1rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
+}
+.project-theme--neurofit .nf-ga4-stage-type {
+  font-size: 0.63rem;
+  letter-spacing: 0.055em;
+}
+.project-theme--neurofit .nf-ga4-stage h4,
+.project-theme--neurofit .nf-ga4-limitations h4,
+.project-theme--neurofit .nf-ga4-indicators h4 {
+  margin: 0 0 0.55rem;
+  color: var(--nf-ink);
+  font-size: 1rem;
   line-height: 1.35;
 }
-
-.project-theme--neurofit .nf-ga4-finding > p {
+.project-theme--neurofit .nf-ga4-stage p,
+.project-theme--neurofit .nf-ga4-stage ul,
+.project-theme--neurofit .nf-ga4-limitations p {
   margin: 0;
-  font-size: 0.88rem;
-  line-height: 1.7;
-}
-
-/* Design Implications */
-
-.project-theme--neurofit .nf-ga4-implication {
-  margin-top: 0.9rem;
-  padding: 0.9rem 1rem;
-  border-left: 3px solid currentColor;
-  background: rgba(120, 120, 120, 0.06);
-  border-radius: 0 0.5rem 0.5rem 0;
-}
-
-.project-theme--neurofit .nf-ga4-implication strong {
-  display: block;
-  margin-bottom: 0.35rem;
-  font-size: 0.75rem;
-}
-
-.project-theme--neurofit .nf-ga4-implication p {
-  margin: 0;
+  color: #51465a;
   font-size: 0.82rem;
-  line-height: 1.6;
+  line-height: 1.55;
 }
-
-/* KPI Framework */
-
-.project-theme--neurofit .nf-ga4-kpi-section {
-  padding-top: 1.15rem;
-  border-top: 1px solid rgba(120, 120, 120, 0.18);
+.project-theme--neurofit .nf-ga4-stage ul {
+  padding-left: 1.1rem;
 }
-
-.project-theme--neurofit .nf-ga4-kpi-heading h5 {
-  margin: 0.45rem 0 1rem;
-  font-size: 1.05rem;
+.project-theme--neurofit .nf-ga4-stage li + li {
+  margin-top: 0.4rem;
 }
-
-.project-theme--neurofit .nf-ga4-kpi-grid {
+.project-theme--neurofit .nf-ga4-validation-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 1rem;
+}
+.project-theme--neurofit .nf-ga4-limitations {
+  border-left: 3px solid var(--ga4-limited);
+  background: #fff9f0;
+}
+.project-theme--neurofit .nf-ga4-limitations .nf-ga4-icon {
+  color: #9a5714;
+  background: #fff0d9;
+}
+.project-theme--neurofit .nf-ga4-indicators {
+  border-left: 3px solid var(--nf-bright);
+  background: #faf7ff;
+}
+.project-theme--neurofit .nf-ga4-indicator-list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.7rem;
+  gap: 0.5rem;
+  margin: 0.8rem 0 0;
+  padding: 0;
+  list-style: none;
 }
-
-.project-theme--neurofit .nf-ga4-kpi {
-  display: flex;
-  flex-direction: column;
-  gap: 0.35rem;
-  padding: 0.9rem;
-  border: 1px solid rgba(120, 120, 120, 0.18);
+.project-theme--neurofit .nf-ga4-indicator-list li {
+  position: relative;
+  padding: 0.55rem 0.6rem 0.55rem 1.6rem;
+  border: 1px solid #e5e0ee;
   border-radius: 0.55rem;
-  background: rgba(120, 120, 120, 0.04);
+  color: #51465a;
+  background: #fff;
+  font-size: 0.75rem;
+  line-height: 1.4;
 }
-
-.project-theme--neurofit .nf-ga4-kpi strong {
-  font-size: 0.78rem;
-  line-height: 1.45;
+.project-theme--neurofit .nf-ga4-indicator-list li::before {
+  position: absolute;
+  left: 0.65rem;
+  color: var(--nf-primary);
+  content: "＋";
+  font-weight: 700;
 }
-
-.project-theme--neurofit .nf-ga4-kpi span {
-  font-size: 0.7rem;
-  line-height: 1.45;
-  opacity: 0.65;
+.project-theme--neurofit .nf-ga4-visual-note {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid #e5e0ee;
 }
-
+.project-theme--neurofit .nf-ga4-visual-note p {
+  margin: 0;
+  color: #665c6c;
+  font-size: 0.72rem;
+  line-height: 1.5;
+}
+.project-theme--neurofit .nf-ga4-visual-note p:first-child {
+  color: #493a30;
+  font-weight: 700;
+}
+@media (max-width: 991.98px) {
+  .project-theme--neurofit .nf-ga4-flow {
+    grid-template-columns: 1fr;
+    gap: 0.7rem;
+  }
+  .project-theme--neurofit .nf-ga4-flow > li:not(:last-child)::after {
+    top: auto;
+    right: auto;
+    bottom: -0.7rem;
+    left: 2rem;
+    width: 0;
+    height: 0.7rem;
+    border-top: 0;
+    border-left: 1px solid #b8b4d4;
+  }
+}
 @media (max-width: 575.98px) {
-  .project-theme--neurofit .nf-ga4-kpi-grid {
+  .project-theme--neurofit .nf-ga4-visual-header,
+  .project-theme--neurofit .nf-ga4-visual-note {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .project-theme--neurofit .nf-ga4-period {
+    text-align: left;
+  }
+  .project-theme--neurofit .nf-ga4-validation-grid,
+  .project-theme--neurofit .nf-ga4-indicator-list {
     grid-template-columns: 1fr;
   }
 }

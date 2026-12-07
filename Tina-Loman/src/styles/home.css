@@ -109,3 +109,8 @@
 html {
   scroll-behavior: smooth;
 }
+
+/* Keep the top of the Neurofit full-page mockup visible in the project card. */
+.neurofit-card-cover img {
+  object-position: top;
+}

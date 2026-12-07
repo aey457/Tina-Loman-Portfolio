@@ -1,10 +1,10 @@
 /* =====================================================
-   OWEN PROJECT THEME
+   OWL PROJECT THEME
    Load AFTER project-detail.css.
 ===================================================== */
 
 :root {
-  /* Light backgrounds for OWEN sections */
+  /* Light backgrounds for OWL sections */
   --project-feature-highlight-bg: #f5f8fb;
   --project-feature-development-bg: #f1f5f9;
 }
@@ -26,22 +26,22 @@
 }
 
 /* =====================================================
-   02 / OWEN BUTTON
+   02 / OWL BUTTON
 ===================================================== */
 
-.btn-custom--owen {
+.btn-custom--owl {
   background-color: #0066cc;
   color: #ffffff;
   border: 2px solid #0066cc;
 }
 
-.btn-custom--owen:hover {
+.btn-custom--owl:hover {
   background-color: #00478f;
   border-color: #00478f;
   color: #ffffff;
 }
 
-.btn-custom--owen:focus-visible {
+.btn-custom--owl:focus-visible {
   outline: 3px solid #f9c846;
   outline-offset: 3px;
 }
@@ -50,67 +50,67 @@
    03 / PRODUCT SHOWCASE — LIGHT THEME
 ===================================================== */
 
-.development-process.project-section--owen {
+.development-process.project-section--owl {
   background: #f5f8fb;
   color: #243746;
 }
 
 /* Override text colours inherited from dark sections */
-.project-section--owen h2,
-.project-section--owen h3,
-.project-section--owen h4 {
+.project-section--owl h2,
+.project-section--owl h3,
+.project-section--owl h4 {
   color: #17324f;
 }
 
-.project-section--owen p {
+.project-section--owl p {
   color: #475569;
 }
 
-.project-section--owen .description {
+.project-section--owl .description {
   color: #52718b;
 }
 
 /* Keep the existing showcase layout */
-.project-section--owen .showcase-row {
+.project-section--owl .showcase-row {
   border-bottom: 1px solid #dce5ed;
 }
 
-.project-section--owen .showcase-row:last-child {
+.project-section--owl .showcase-row:last-child {
   border-bottom: none;
 }
 
 /* Browser frames */
-.project-section--owen .browser-frame {
+.project-section--owl .browser-frame {
   background: #ffffff;
   border: 1px solid #dce5ed;
 }
 
 /* Contributions */
-.project-section--owen .showcase-contribution {
+.project-section--owl .showcase-contribution {
   color: #475569;
 }
 
-.project-section--owen .showcase-contribution strong {
+.project-section--owl .showcase-contribution strong {
   color: #17324f;
 }
 
 /* ==========================================
-   OWEN PRODUCT OVERVIEW
+   OWL PRODUCT OVERVIEW
 ========================================== */
 
-.owen-product-overview {
+.owl-product-overview {
   background: #f5f8fb;
 }
 
 /* Portal screenshots */
-.owen-product-overview .detail-section-image img {
+.owl-product-overview .detail-section-image img {
   display: block;
   width: 100%;
   height: auto;
 }
 
 /* Ownership label */
-.owen-ownership-label {
+.owl-ownership-label {
   color: #1766a0;
   font-size: 0.85rem;
   font-weight: 600;
@@ -121,14 +121,14 @@
    INTERNAL CMS CARD
 ========================================== */
 
-.owen-cms-card {
+.owl-cms-card {
   padding: 2rem;
   background: linear-gradient(145deg, #f0f3f6, #ffffff);
   border: 1px solid #dce5ed;
   border-radius: 16px;
 }
 
-.owen-cms-label {
+.owl-cms-label {
   display: block;
   color: #64748b;
   font-size: 0.75rem;
@@ -137,13 +137,13 @@
   margin-bottom: 0.75rem;
 }
 
-.owen-cms-card h3 {
+.owl-cms-card h3 {
   color: #17324f;
   font-size: 1.25rem;
   margin-bottom: 0.75rem;
 }
 
-.owen-cms-card p {
+.owl-cms-card p {
   color: #475569;
   line-height: 1.7;
   margin-bottom: 0;
@@ -153,7 +153,7 @@
    DESIGN CONTRIBUTION CARDS
 ========================================== */
 
-.owen-impact-card {
+.owl-impact-card {
   height: 100%;
   padding: 2rem;
   background: linear-gradient(145deg, #f0f3f6, #ffffff);
@@ -161,7 +161,7 @@
   border-radius: 16px;
 }
 
-.owen-impact-number {
+.owl-impact-number {
   display: block;
   font-size: clamp(2rem, 3vw, 2.75rem);
   font-weight: 700;
@@ -170,13 +170,13 @@
   margin-bottom: 1.25rem;
 }
 
-.owen-impact-card h3 {
+.owl-impact-card h3 {
   font-size: 1.1rem;
   color: #17324f;
   margin-bottom: 0.75rem;
 }
 
-.owen-impact-card p {
+.owl-impact-card p {
   color: #475569;
   line-height: 1.65;
   margin-bottom: 0;
@@ -187,24 +187,24 @@
 ========================================== */
 
 @media (max-width: 767.98px) {
-  .owen-cms-card,
-  .owen-impact-card {
+  .owl-cms-card,
+  .owl-impact-card {
     padding: 1.5rem;
   }
 }
 
 /* ==========================================
-   OWEN CHALLENGE METRIC
+   OWL CHALLENGE METRIC
 ========================================== */
 
-.owen-metric {
+.owl-metric {
   background: #ffffff;
   border: 1px solid #dce5ed;
   border-radius: 16px;
   padding: clamp(1.5rem, 3vw, 2.5rem);
 }
 
-.owen-metric-label {
+.owl-metric-label {
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.08em;
@@ -212,20 +212,20 @@
   margin-bottom: 2rem;
 }
 
-.owen-metric-values {
+.owl-metric-values {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: center;
   gap: clamp(0.5rem, 1.5vw, 1.5rem);
 }
 
-.owen-metric-item {
+.owl-metric-item {
   display: flex;
   flex-direction: column;
   min-width: 0;
 }
 
-.owen-metric-number {
+.owl-metric-number {
   font-size: clamp(2.25rem, 4vw, 4rem);
   font-weight: 700;
   line-height: 1.1;
@@ -234,22 +234,22 @@
   color: #17324f;
 }
 
-.owen-metric-number--accent {
+.owl-metric-number--accent {
   color: #1766a0;
 }
 
-.owen-metric-year {
+.owl-metric-year {
   font-size: 0.875rem;
   color: #64748b;
   margin-top: 0.5rem;
 }
 
-.owen-metric-arrow {
+.owl-metric-arrow {
   font-size: 1.5rem;
   color: #94a3b8;
 }
 
-.owen-metric-description {
+.owl-metric-description {
   border-top: 1px solid #dce5ed;
   margin-top: 2rem;
   padding-top: 1.25rem;
@@ -258,7 +258,7 @@
   line-height: 1.6;
 }
 
-.owen-metric-source {
+.owl-metric-source {
   font-size: 0.75rem;
   color: #64748b;
   margin-bottom: 0;
@@ -266,61 +266,61 @@
 
 /* Mobile */
 @media (max-width: 575.98px) {
-  .owen-metric {
+  .owl-metric {
     padding: 1.25rem;
   }
 
-  .owen-metric-number {
+  .owl-metric-number {
     font-size: clamp(2rem, 9vw, 3rem);
   }
 
-  .owen-metric-year {
+  .owl-metric-year {
     font-size: 0.75rem;
   }
 
-  .owen-metric-arrow {
+  .owl-metric-arrow {
     font-size: 1.125rem;
   }
 }
 
-/* OWEN Design Approach */
+/* OWL Design Approach */
 
-.owen-design-approach .delivery-process {
+.owl-design-approach .delivery-process {
   width: 100%;
 }
 
 /* Keep cards equal height */
-.owen-design-approach .delivery-card {
+.owl-design-approach .delivery-card {
   height: 100%;
 }
 
 /* Prevent long process labels from overflowing */
-.owen-design-approach .process-label {
+.owl-design-approach .process-label {
   white-space: normal;
 }
 
 /* Agile note */
-.owen-agile-note {
+.owl-agile-note {
   font-size: 0.875rem;
   color: #64748b;
   line-height: 1.6;
 }
 
 /* ==========================================
-   OWEN — Key Design Solutions
+   OWL — Key Design Solutions
 ========================================== */
 
 /* Browser Frame & Carousel Layout */
-.owen-solutions .dynamic-data-visual,
-.owen-solutions .browser-frame,
-.owen-solutions .owen-feature-carousel {
+.owl-solutions .dynamic-data-visual,
+.owl-solutions .browser-frame,
+.owl-solutions .owl-feature-carousel {
   width: 100%;
   max-width: none;
   min-width: 0;
 }
 
 /* Scrollable Figma Screenshots */
-.owen-solutions .carousel-image-stage {
+.owl-solutions .carousel-image-stage {
   display: block;
   width: 100%;
   height: 430px;
@@ -331,7 +331,7 @@
   overscroll-behavior: contain;
 }
 
-.owen-solutions .carousel-image-stage img {
+.owl-solutions .carousel-image-stage img {
   display: block;
   width: 100%;
   height: auto;
@@ -340,7 +340,7 @@
 }
 
 /* Pain Point Container */
-.owen-solutions .owen-pain-points {
+.owl-solutions .owl-pain-points {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -349,7 +349,7 @@
 }
 
 /* Pain Point Label */
-.owen-solutions .owen-pain-points-label {
+.owl-solutions .owl-pain-points-label {
   font-size: 0.72rem;
   font-weight: 500;
   text-transform: uppercase;
@@ -359,7 +359,7 @@
 }
 
 /* Pain Point Tags */
-.owen-solutions .owen-pain-tag {
+.owl-solutions .owl-pain-tag {
   display: inline-block;
   padding: 0.28rem 0.65rem;
   border: 1px solid #e8b4bc;
@@ -372,11 +372,11 @@
 }
 
 /* Section Spacing */
-.owen-solutions {
+.owl-solutions {
   padding-bottom: 7rem;
 }
 
-.owen-solutions .feature-development-row:last-child {
+.owl-solutions .feature-development-row:last-child {
   padding-bottom: 2rem;
 }
 
@@ -385,11 +385,11 @@
 ========================================== */
 
 @media (max-width: 767.98px) {
-  .owen-solutions {
+  .owl-solutions {
     padding-bottom: 4rem;
   }
 
-  .owen-solutions .carousel-image-stage {
+  .owl-solutions .carousel-image-stage {
     height: 300px;
   }
 }
@@ -399,7 +399,7 @@
 ========================================== */
 
 @media (prefers-reduced-motion: reduce) {
-  .owen-solutions .carousel-item {
+  .owl-solutions .carousel-item {
     transition: none !important;
   }
 }
@@ -410,36 +410,36 @@
 
 /* Research activities */
 
-.owen-usability .owen-research-activities h3 {
+.owl-usability .owl-research-activities h3 {
   font-size: 1.1rem;
   font-weight: 600;
   margin-bottom: 1rem;
 }
 
-.owen-usability .owen-research-activities ul {
+.owl-usability .owl-research-activities ul {
   padding-left: 1.25rem;
   margin-bottom: 0;
 }
 
-.owen-usability .owen-research-activities li {
+.owl-usability .owl-research-activities li {
   margin-bottom: 0.65rem;
   line-height: 1.65;
 }
 
 /* Participant feedback panel */
 
-.owen-usability .owen-feedback-panel {
+.owl-usability .owl-feedback-panel {
   background: #f6f8fb;
   border: 1px solid #e7ebf0;
   border-radius: 16px;
   padding: 2rem;
 }
 
-.owen-usability .owen-feedback-header {
+.owl-usability .owl-feedback-header {
   margin-bottom: 1.5rem;
 }
 
-.owen-usability .owen-feedback-eyebrow {
+.owl-usability .owl-feedback-eyebrow {
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.1em;
@@ -448,13 +448,13 @@
   margin-bottom: 0.5rem;
 }
 
-.owen-usability .owen-feedback-header h3 {
+.owl-usability .owl-feedback-header h3 {
   font-size: 1.4rem;
   font-weight: 600;
   margin-bottom: 0.6rem;
 }
 
-.owen-usability .owen-feedback-header > p:last-child {
+.owl-usability .owl-feedback-header > p:last-child {
   font-size: 0.9rem;
   line-height: 1.6;
   color: #64748b;
@@ -463,13 +463,13 @@
 
 /* Quote cards */
 
-.owen-usability .owen-quotes {
+.owl-usability .owl-quotes {
   display: flex;
   flex-direction: column;
   gap: 1rem;
 }
 
-.owen-usability .owen-quote-card {
+.owl-usability .owl-quote-card {
   position: relative;
   background: #ffffff;
   border: 1px solid #e5eaf0;
@@ -482,13 +482,13 @@
 }
 
 @media (hover: hover) {
-  .owen-usability .owen-quote-card:hover {
+  .owl-usability .owl-quote-card:hover {
     transform: translateY(-2px);
     box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
   }
 }
 
-.owen-usability .owen-quote-mark {
+.owl-usability .owl-quote-mark {
   display: block;
   font-family: Georgia, serif;
   font-size: 2.8rem;
@@ -497,7 +497,7 @@
   margin-bottom: 0.65rem;
 }
 
-.owen-usability .owen-quote-card blockquote {
+.owl-usability .owl-quote-card blockquote {
   margin: 0 0 1.1rem;
   padding: 0;
   border: 0;
@@ -508,7 +508,7 @@
   font-style: italic;
 }
 
-.owen-usability .owen-quote-card figcaption {
+.owl-usability .owl-quote-card figcaption {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -516,7 +516,7 @@
   gap: 0.5rem;
 }
 
-.owen-usability .owen-quote-category {
+.owl-usability .owl-quote-category {
   font-size: 0.7rem;
   font-weight: 600;
   color: #506782;
@@ -525,14 +525,14 @@
   padding: 0.3rem 0.65rem;
 }
 
-.owen-usability .owen-quote-source {
+.owl-usability .owl-quote-source {
   font-size: 0.72rem;
   color: #64748b;
 }
 
 /* Small note */
 
-.owen-usability .owen-feedback-note {
+.owl-usability .owl-feedback-note {
   font-size: 0.75rem;
   line-height: 1.5;
   color: #64748b;
@@ -542,36 +542,36 @@
 /* Responsive */
 
 @media (max-width: 991.98px) {
-  .owen-usability .owen-feedback-panel {
+  .owl-usability .owl-feedback-panel {
     padding: 1.5rem;
   }
 }
 
 @media (max-width: 767.98px) {
-  .owen-usability .owen-feedback-panel {
+  .owl-usability .owl-feedback-panel {
     padding: 1.25rem;
   }
 
-  .owen-usability .owen-feedback-header h3 {
+  .owl-usability .owl-feedback-header h3 {
     font-size: 1.2rem;
   }
 
-  .owen-usability .owen-quote-card {
+  .owl-usability .owl-quote-card {
     padding: 1.15rem;
   }
 
-  .owen-usability .owen-quote-card blockquote {
+  .owl-usability .owl-quote-card blockquote {
     font-size: 0.9rem;
   }
 
-  .owen-usability .owen-quote-card figcaption {
+  .owl-usability .owl-quote-card figcaption {
     align-items: flex-start;
     flex-direction: column;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .owen-usability .owen-quote-card {
+  .owl-usability .owl-quote-card {
     transition: none;
   }
 }
@@ -580,38 +580,38 @@
    SELECTED DESIGN ITERATIONS
    ========================================== */
 
-.owen-usability .owen-iterations {
+.owl-usability .owl-iterations {
   margin-top: 5rem;
 }
 
 /* Section introduction */
 
-.owen-usability .owen-iterations-intro {
+.owl-usability .owl-iterations-intro {
   max-width: 760px;
   margin-bottom: 3.5rem;
 }
 
-.owen-usability .owen-iterations-intro h2 {
+.owl-usability .owl-iterations-intro h2 {
   margin-bottom: 1rem;
 }
 
-.owen-usability .owen-iterations-intro > p:last-child {
+.owl-usability .owl-iterations-intro > p:last-child {
   color: #64748b;
   line-height: 1.75;
 }
 
 /* Individual case */
 
-.owen-usability .owen-iteration-case {
+.owl-usability .owl-iteration-case {
   padding: 3rem 0;
 }
 
-.owen-usability .owen-iteration-case + .owen-iteration-case {
+.owl-usability .owl-iteration-case + .owl-iteration-case {
   border-top: 1px solid #e5eaf0;
   margin-top: 1rem;
 }
 
-.owen-usability .owen-iteration-number {
+.owl-usability .owl-iteration-number {
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.08em;
@@ -620,7 +620,7 @@
   margin-bottom: 0.8rem;
 }
 
-.owen-usability .owen-iteration-title {
+.owl-usability .owl-iteration-title {
   font-size: clamp(1.35rem, 2vw, 1.75rem);
   font-weight: 600;
   line-height: 1.35;
@@ -629,20 +629,20 @@
 
 /* Storytelling */
 
-.owen-usability .owen-iteration-story {
+.owl-usability .owl-iteration-story {
   display: flex;
   flex-direction: column;
   gap: 1.25rem;
 }
 
-.owen-usability .owen-story-item h4 {
+.owl-usability .owl-story-item h4 {
   font-size: 0.85rem;
   font-weight: 700;
   margin-bottom: 0.4rem;
   color: #334155;
 }
 
-.owen-usability .owen-story-item p {
+.owl-usability .owl-story-item p {
   font-size: 0.95rem;
   line-height: 1.75;
   color: #475569;
@@ -651,24 +651,24 @@
 
 /* Comparison panel */
 
-.owen-usability .owen-comparison {
+.owl-usability .owl-comparison {
   background: #f6f8fb;
   border: 1px solid #e7ebf0;
   border-radius: 16px;
   padding: 1.5rem;
 }
 
-.owen-usability .owen-comparison-header {
+.owl-usability .owl-comparison-header {
   margin-bottom: 1.5rem;
 }
 
-.owen-usability .owen-comparison-header h4 {
+.owl-usability .owl-comparison-header h4 {
   font-size: 1rem;
   font-weight: 600;
   margin-bottom: 0.4rem;
 }
 
-.owen-usability .owen-comparison-header p {
+.owl-usability .owl-comparison-header p {
   font-size: 0.85rem;
   color: #64748b;
   line-height: 1.6;
@@ -677,22 +677,22 @@
 
 /* Two-column comparison */
 
-.owen-usability .owen-comparison-grid {
+.owl-usability .owl-comparison-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1rem;
 }
 
-.owen-usability .owen-comparison-item {
+.owl-usability .owl-comparison-item {
   min-width: 0;
   margin: 0;
 }
 
-.owen-usability .owen-comparison-label {
+.owl-usability .owl-comparison-label {
   margin-bottom: 0.7rem;
 }
 
-.owen-usability .owen-option-badge {
+.owl-usability .owl-option-badge {
   display: inline-block;
   padding: 0.35rem 0.7rem;
   border-radius: 999px;
@@ -702,14 +702,14 @@
   font-weight: 600;
 }
 
-.owen-usability .owen-option-badge.is-refined {
+.owl-usability .owl-option-badge.is-refined {
   background: #e5f2ec;
   color: #2d6b52;
 }
 
 /* Screenshot frame */
 
-.owen-usability .owen-comparison-item a {
+.owl-usability .owl-comparison-item a {
   display: block;
   overflow: hidden;
   border: 1px solid #dce3ec;
@@ -718,16 +718,16 @@
   transition: box-shadow 0.2s ease;
 }
 
-.owen-usability .owen-comparison-item a:hover {
+.owl-usability .owl-comparison-item a:hover {
   box-shadow: 0 5px 18px rgba(15, 23, 42, 0.1);
 }
 
-.owen-usability .owen-comparison-item a:focus-visible {
+.owl-usability .owl-comparison-item a:focus-visible {
   outline: 3px solid #4c83c3;
   outline-offset: 3px;
 }
 
-.owen-usability .owen-comparison-item img {
+.owl-usability .owl-comparison-item img {
   display: block;
   width: 100%;
   height: 240px;
@@ -737,14 +737,14 @@
 
 /* Captions */
 
-.owen-usability .owen-comparison-item figcaption {
+.owl-usability .owl-comparison-item figcaption {
   font-size: 0.78rem;
   line-height: 1.55;
   color: #64748b;
   margin-top: 0.7rem;
 }
 
-.owen-usability .owen-comparison-note {
+.owl-usability .owl-comparison-note {
   font-size: 0.72rem;
   color: #64748b;
   margin: 1.2rem 0 0;
@@ -753,87 +753,87 @@
 /* Responsive */
 
 @media (max-width: 991.98px) {
-  .owen-usability .owen-iterations {
+  .owl-usability .owl-iterations {
     margin-top: 4rem;
   }
 
-  .owen-usability .owen-iteration-case {
+  .owl-usability .owl-iteration-case {
     padding: 2.5rem 0;
   }
 }
 
 @media (max-width: 575.98px) {
-  .owen-usability .owen-comparison {
+  .owl-usability .owl-comparison {
     padding: 1rem;
   }
 
-  .owen-usability .owen-comparison-grid {
+  .owl-usability .owl-comparison-grid {
     grid-template-columns: 1fr;
   }
 
-  .owen-usability .owen-comparison-item img {
+  .owl-usability .owl-comparison-item img {
     height: 220px;
   }
 
-  .owen-usability .owen-iterations-intro {
+  .owl-usability .owl-iterations-intro {
     margin-bottom: 2rem;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .owen-usability .owen-comparison-item a {
+  .owl-usability .owl-comparison-item a {
     transition: none;
   }
 }
 
 /* =====================================================
    05 / DISCOVERY ARTIFACTS & RESULTS
-   Aligned with existing OWEN styling and project-detail.css.
+   Aligned with existing OWL styling and project-detail.css.
 ===================================================== */
 
 /* Discovery: optional artifact evidence */
-.owen-design-approach .owen-artifacts > h3 {
+.owl-design-approach .owl-artifacts > h3 {
   margin-bottom: 0.75rem;
 }
-.owen-artifacts__intro {
+.owl-artifacts__intro {
   max-width: 720px;
 }
-.owen-artifact {
+.owl-artifact {
   margin: 0;
   overflow: hidden;
   border: 1px solid rgba(80, 94, 115, 0.17);
   border-radius: 16px;
   background: #fff;
 }
-.owen-artifact figcaption {
+.owl-artifact figcaption {
   padding: 1.25rem 1.4rem;
 }
-.owen-artifact figcaption h4 {
+.owl-artifact figcaption h4 {
   font-size: 1.05rem;
   margin-bottom: 0.45rem;
 }
-.owen-artifact figcaption p {
+.owl-artifact figcaption p {
   margin: 0;
   font-size: 0.95rem;
 }
-.owen-artifacts__note {
+.owl-artifacts__note {
   margin-top: 1rem;
   font-size: 0.85rem;
   opacity: 0.75;
 }
 
 /* Results: intentionally use the existing storytelling section rhythm. */
-.owen-results {
+.owl-results {
   background: transparent;
 }
-.owen-results-lead {
+.owl-results-lead {
   max-width: 720px;
 }
-.owen-results-block {
+.owl-results-block {
   padding: 3.25rem 0;
   border-top: 1px solid rgba(80, 94, 115, 0.18);
 }
-.owen-results-kicker {
+.owl-results-kicker {
   margin-bottom: 0.8rem;
   font-size: 0.76rem;
   font-weight: 700;
@@ -841,50 +841,50 @@
   text-transform: uppercase;
   opacity: 0.68;
 }
-.owen-results-block h3,
-.owen-results-status h3 {
+.owl-results-block h3,
+.owl-results-status h3 {
   margin-bottom: 1.2rem;
 }
-.owen-results-block p {
+.owl-results-block p {
   max-width: 65ch;
 }
-.owen-results-deliverables {
+.owl-results-deliverables {
   border-top: 1px solid rgba(80, 94, 115, 0.16);
 }
-.owen-results-deliverable {
+.owl-results-deliverable {
   display: grid;
   grid-template-columns: 2rem 1fr;
   gap: 1rem;
   padding: 1.1rem 0;
   border-bottom: 1px solid rgba(80, 94, 115, 0.16);
 }
-.owen-results-deliverable > span {
+.owl-results-deliverable > span {
   font-size: 0.85rem;
   opacity: 0.6;
   font-weight: 700;
 }
-.owen-results-deliverable h4 {
+.owl-results-deliverable h4 {
   font-size: 1.06rem;
   margin: 0 0 0.3rem;
 }
-.owen-results-deliverable p {
+.owl-results-deliverable p {
   font-size: 0.94rem;
   margin: 0;
 }
 
-.owen-results-assessment {
+.owl-results-assessment {
   padding: clamp(1.5rem, 4vw, 3rem);
   border-radius: 18px;
   background: #f0f4f8;
   border: 1px solid rgba(80, 94, 115, 0.12);
 }
-.owen-results-assessment__label {
+.owl-results-assessment__label {
   font-size: 0.73rem;
   letter-spacing: 0.1em;
   font-weight: 700;
   opacity: 0.7;
 }
-.owen-results-assessment__number {
+.owl-results-assessment__number {
   font-size: clamp(4rem, 8vw, 6.5rem);
   line-height: 1.1;
   font-weight: 700;
@@ -892,67 +892,67 @@
   margin: 1rem 0 0.4rem;
   font-variant-numeric: tabular-nums;
 }
-.owen-results-assessment__number span {
+.owl-results-assessment__number span {
   font-size: 0.43em;
   opacity: 0.6;
   letter-spacing: -0.02em;
 }
-.owen-results-assessment__caption {
+.owl-results-assessment__caption {
   font-weight: 600;
   margin-bottom: 1.15rem;
 }
-.owen-results-assessment__track {
+.owl-results-assessment__track {
   height: 8px;
   border-radius: 20px;
   background: #d4dfe9;
   overflow: hidden;
 }
-.owen-results-assessment__track span {
+.owl-results-assessment__track span {
   display: block;
   width: 84.615%;
   height: 100%;
   background: #416d88;
   border-radius: inherit;
 }
-.owen-results-assessment__note {
+.owl-results-assessment__note {
   margin: 0.9rem 0 0;
   font-size: 0.86rem;
   opacity: 0.7;
 }
 
-.owen-results-learning {
+.owl-results-learning {
   padding: 1.5rem;
   border: 1px solid rgba(80, 94, 115, 0.16);
   border-radius: 14px;
   background: #fff;
 }
-.owen-results-learning__number {
+.owl-results-learning__number {
   display: block;
   margin-bottom: 1.1rem;
   font-size: 0.8rem;
   opacity: 0.6;
 }
-.owen-results-learning h4 {
+.owl-results-learning h4 {
   font-size: 1.13rem;
   margin-bottom: 0.6rem;
 }
-.owen-results-learning p {
+.owl-results-learning p {
   margin: 0;
   font-size: 0.96rem;
   line-height: 1.65;
 }
-.owen-results-status {
+.owl-results-status {
   padding: 2rem 0 0;
   border-top: 1px solid rgba(80, 94, 115, 0.18);
 }
-.owen-results-status p:last-child {
+.owl-results-status p:last-child {
   margin-bottom: 0;
 }
 @media (max-width: 767.98px) {
-  .owen-results-block {
+  .owl-results-block {
     padding: 2.5rem 0;
   }
-  .owen-results-assessment {
+  .owl-results-assessment {
     padding: 1.5rem;
   }
 }
@@ -960,16 +960,16 @@
 /* =====================================================
    SECTION 02 — SELECTED DESIGN ARTIFACTS
 ===================================================== */
-.owen-design-approach .owen-artifacts {
+.owl-design-approach .owl-artifacts {
   width: 100%;
   min-width: 0;
 }
 
-.owen-design-approach .owen-artifacts > .row > [class*="col-"] {
+.owl-design-approach .owl-artifacts > .row > [class*="col-"] {
   min-width: 0;
 }
 
-.owen-design-approach .owen-artifact {
+.owl-design-approach .owl-artifact {
   display: flex;
   flex-direction: column;
   width: 100%;
@@ -977,7 +977,7 @@
   height: 100%;
 }
 
-.owen-design-approach .owen-artifact__image {
+.owl-design-approach .owl-artifact__image {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -989,7 +989,7 @@
   border-bottom: 1px solid #dce5ed;
 }
 
-.owen-design-approach .owen-artifact__image img {
+.owl-design-approach .owl-artifact__image img {
   display: block;
   width: 100%;
   height: 100%;
@@ -998,27 +998,27 @@
   object-position: center;
 }
 
-.owen-design-approach .owen-artifact figcaption {
+.owl-design-approach .owl-artifact figcaption {
   flex: 1;
 }
 
 @media (max-width: 575.98px) {
-  .owen-design-approach .owen-artifact__image {
+  .owl-design-approach .owl-artifact__image {
     aspect-ratio: 4 / 3;
   }
 }
 
 /* Section 03 — Key Design Solutions: text colours */
 
-.owen-solutions > .container > .row:first-child .description {
+.owl-solutions > .container > .row:first-child .description {
   color: #64748b;
 }
 
-.owen-solutions > .container > .row:first-child h2 {
+.owl-solutions > .container > .row:first-child h2 {
   color: #334155;
 }
 
-.owen-solutions > .container > .row:first-child .feature-development-intro {
+.owl-solutions > .container > .row:first-child .feature-development-intro {
   color: #64748b;
 }
 
@@ -1028,36 +1028,36 @@
 ========================================== */
 
 /* Section heading and all solution headings */
-.owen-solutions h2,
-.owen-solutions h3,
-.owen-solutions h4 {
+.owl-solutions h2,
+.owl-solutions h3,
+.owl-solutions h4 {
   color: #334155;
 }
 
 /* Body paragraphs */
-.owen-solutions p,
-.owen-solutions .feature-development-intro,
-.owen-solutions .feature-detail-point p {
+.owl-solutions p,
+.owl-solutions .feature-development-intro,
+.owl-solutions .feature-detail-point p {
   color: #64748b;
 }
 
 /* Solution numbers: 01, 02, 03 */
-.owen-solutions .feature-detail-number {
+.owl-solutions .feature-detail-number {
   color: #64748b;
 }
 
 /* Addresses label */
-.owen-solutions .owen-pain-points-label {
+.owl-solutions .owl-pain-points-label {
   color: #64748b;
 }
 
 /* Keep pain-point tags in their original rose colours */
-.owen-solutions .owen-pain-tag {
+.owl-solutions .owl-pain-tag {
   color: #9f3347;
 }
 
 /* Browser frame headings remain readable */
-.owen-solutions .browser-address,
-.owen-solutions .screen-caption {
+.owl-solutions .browser-address,
+.owl-solutions .screen-caption {
   color: #475569;
 }
