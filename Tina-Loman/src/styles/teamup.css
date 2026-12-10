@@ -1,0 +1,60 @@
+/* Portfolio typography, containers and shared case-study styles remain primary.
+   TeamUp-only accent palette mapped from team-up-app/src/styles/tokens.css. */
+.project-theme--teamup {
+  --tu-beige: #fffefa;
+  --tu-navy: #5668b0;
+  --tu-hover: #48599b;
+  --tu-wenge: #5d576b;
+  --tu-alabaster: #e6ebe0;
+  --tu-violet: #b8b4d4;
+  --tu-ink: #0f0f0f;
+  --tu-radius: 24px;
+  color: var(--tu-ink);
+  background: var(--tu-beige);
+}
+.project-theme--teamup .project-hero {
+  background: radial-gradient(ellipse at 95% 0%, #e6ebe0 0%, transparent 48%), radial-gradient(ellipse at 0% 35%, #b8b4d433 0%, transparent 45%), var(--tu-beige);
+}
+.project-theme--teamup .project-hero-intro h1 { color: var(--tu-wenge); }
+.project-theme--teamup .project-hero-tagline { opacity: 1; color: var(--tu-wenge); }
+.project-theme--teamup .teamup-launch-panel { margin: 2rem auto 0; max-width: 700px; }
+.project-theme--teamup .teamup-launch-panel p { margin: .85rem 0 1.25rem; }
+.project-theme--teamup .teamup-status { display: inline-block; background: var(--tu-alabaster); color: #343c39; border-radius: 99px; padding: .35rem .85rem; font-size: .85rem; font-weight: 600; }
+.project-theme--teamup .teamup-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: .75rem; }
+.project-theme--teamup .teamup-button { width: auto; min-height: 48px; padding: .7rem 1.35rem; border: 1px solid var(--tu-navy); border-radius: 12px; color: #394982; background: var(--tu-beige); font-size: 1rem; font-weight: 600; }
+.project-theme--teamup .teamup-button--primary { background: var(--tu-navy); color: var(--tu-beige); }
+.project-theme--teamup .teamup-button:hover { background: var(--tu-alabaster); color: #394982; }
+.project-theme--teamup .teamup-button--primary:hover { background: var(--tu-hover); color: var(--tu-beige); }
+.project-theme--teamup a:focus-visible { outline: 3px solid var(--tu-ink); outline-offset: 4px; }
+.project-theme--teamup .teamup-credibility { display: inline-block; margin-top: 1.25rem; color: #394982; text-underline-offset: .2em; font-size: .9rem; }
+.project-theme--teamup .teamup-resource { color: #394982; text-underline-offset: .2em; }
+.project-theme--teamup .project-hero--teamup { background: linear-gradient(135deg, #e6ebe0, #b8b4d4, #f4f1bb); border-radius: var(--tu-radius); }
+.project-theme--teamup .teamup-caption { max-width: 780px; margin: 1rem auto 0; color: var(--tu-wenge); font-size: .875rem; line-height: 1.6; text-align: center; }
+.project-theme--teamup .project-meta-grid { background: #e6ebe066; border-radius: var(--tu-radius); padding: 1.5rem; }
+.project-theme--teamup .teamup-section { padding: 5rem 0; }
+.project-theme--teamup .teamup-section--soft { background: #e6ebe055; }
+.project-theme--teamup .teamup-story-grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 4rem; }
+.project-theme--teamup .teamup-story-grid > *, .project-theme--teamup .teamup-card-grid > * { min-width: 0; }
+.project-theme--teamup .description { color: var(--tu-wenge); letter-spacing: .08em; }
+.project-theme--teamup .teamup-prose p { line-height: 1.8; }
+.project-theme--teamup .teamup-section-heading { max-width: 780px; margin-bottom: 2rem; }
+.project-theme--teamup .teamup-card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+.project-theme--teamup .teamup-card { border: 1px solid #5668b033; border-radius: var(--tu-radius); background: var(--tu-beige); padding: 1.75rem; }
+.project-theme--teamup .teamup-card h3 { margin: 1rem 0 .75rem; font-size: var(--fs-h3); }
+.project-theme--teamup .teamup-card p { margin-bottom: 0; }
+.project-theme--teamup .teamup-card-number { color: #394982; font-size: .9rem; font-weight: 700; }
+.project-theme--teamup .teamup-section--ink { color: var(--tu-beige); background: #242c4a; }
+.project-theme--teamup .teamup-section--ink .description { color: #e6ebe0; }
+.project-theme--teamup .teamup-evidence { margin-top: 1.5rem; padding: 1.5rem; border: 1px solid #b8b4d477; border-radius: var(--tu-radius); }
+.project-theme--teamup .teamup-evidence strong { color: #f4f1bb; }
+.project-theme--teamup .teamup-evidence p { margin: .75rem 0 0; }
+.project-theme--teamup .teamup-final-panel { background: linear-gradient(125deg, #e6ebe0, #b8b4d433); border-radius: var(--tu-radius); text-align: center; padding: 3rem; }
+.project-theme--teamup .teamup-final-panel > p, .project-theme--teamup .teamup-final-panel h2 { max-width: 740px; margin-left: auto; margin-right: auto; }
+.project-theme--teamup .teamup-final-panel .teamup-actions { margin-top: 1.5rem; }
+@media (max-width: 767.98px) {
+  .project-theme--teamup .teamup-section { padding: 3rem 0; }
+  .project-theme--teamup .teamup-story-grid, .project-theme--teamup .teamup-card-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+  .project-theme--teamup .teamup-actions { flex-direction: column; }
+  .project-theme--teamup .teamup-button { width: 100%; }
+  .project-theme--teamup .teamup-final-panel { padding: 2rem 1.25rem; }
+}

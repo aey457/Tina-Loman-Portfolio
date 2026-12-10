@@ -1,15 +1,10 @@
-<div class="mt-4">
-  <p class="mb-3">
-    Explore AI-powered questionnaire generation and intelligent team matching in an interactive Guest Demo. No account required.
-  </p>
-  <a
-    href="{{ liveDemoUrl }}"
-    class="btn-custom btn-custom-xs w-auto px-4"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    Launch Live Demo
-    <span class="visually-hidden">(opens in a new tab)</span>
-    <span aria-hidden="true">→</span>
+<div class="teamup-actions">
+  <a href="{{ liveDemoUrl }}" class="btn-custom teamup-button teamup-button--primary" target="_blank" rel="noopener noreferrer">
+    Explore Live Demo <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span>
   </a>
+  {% if showPrototype %}
+  <a href="{{ figmaPrototypeUrl }}" class="btn-custom teamup-button" target="_blank" rel="noopener noreferrer">
+    Figma Prototype <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span>
+  </a>
+  {% endif %}
 </div>

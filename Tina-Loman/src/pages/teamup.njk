@@ -1,256 +1,109 @@
 ---
-title: TEAMUP Case Study
+title: TeamUp — From Hackathon MVP to Live AI Application
 permalink: /teamup/
 layout: layouts/base.njk
-liveDemoUrl: https://team-up-app-eta.vercel.app
+projectCSS: /styles/teamup.css
+liveDemoUrl: https://teamup.tinaloman.com/
+figmaPrototypeUrl: https://www.figma.com/proto/7JivzuENN1y7XwmeQQWdRb/INF2191-Design-Project-Tina-Lo?node-id=3165-2314&t=swRKfTg0TjaSbZhx-1&scaling=min-zoom&content-scaling=fixed&page-id=2729%3A2964&starting-point-node-id=3165%3A2314
 ---
 
-<!-- =====================================================
-     PROJECT HERO
-====================================================== -->
-
-<section class="project-hero">
-
-  <div class="container">
-
-
-    <!-- =========================
-         PROJECT INTRO
-    ========================== -->
-
-    <div class="project-hero-intro text-center">
-
-      <p class="description">
-        UI Design · Full-stack Web Development
-      </p>
-
-      <h1>
-        Team Up / 2025 Google Developer Mac-a-Thon Top 4 Project
-      </h1>
-
-      <p class="project-hero-tagline">
-        Designing and building an AI-powered team matching platform that reduced manual event coordination by automatically generating customized registration forms and matching participants based on skills, interests, and preferences.
-      </p>
-
-      {% include "components/teamup-live-demo.njk" %}
-
-    </div>
-
-
-    <!-- =========================
-         PROJECT HERO VISUAL
-    ========================== -->
-
-    <div class="project-hero-visual project-hero--eleganza">
-
-
-      <!-- MAIN DESKTOP SCREEN -->
-
-      <div class="hero-screen hero-screen--main">
-
-        <img
-          src="/assets/images/TeamUp/2.5 Send Team Matching Result Notification Screen.jpg"
-          alt="Eleganza Violin Studio desktop website"
-        >
-
-      </div>
-
-      <!-- MOBILE SCREEN -->
-
-      <div class="hero-screen hero-screen--mobile">
-
-        <img
-          src="/assets/images/TeamUp/1.1 Homepage Screen(RWD-Desktop).jpg"
-          alt="Eleganza Violin Studio mobile website"
-        >
-
-      </div>
-
-      <!-- SECONDARY FEATURE SCREEN -->
-
-      <div class="hero-screen hero-screen--feature">
-
-        <img
-          src="/assets/images/TeamUp/1.2 Team-up Form Generation Screen.jpg"
-          alt="Eleganza violin shopping experience"
-        >
-
-      </div>
-
-    </div>
-
-
-    <!-- =========================
-         PROJECT OVERVIEW
-    ========================== -->
-
-    <div class="project-overview">
-
-      <div class="row g-5 align-items-start">
-
-
-        <!-- LEFT / ABOUT -->
-
-        <div class="col-lg-6">
-
-          <p class="description">
-            About the Project
-          </p>
-
-          <h2>
-            AI-powered Team Matching Platform
-          </h2>
-
-          <p class="project-overview-description">
-            Team Up is an AI-powered web application designed to help event organizers efficiently build balanced project teams.
-
-Instead of manually reviewing dozens of registration forms, organizers describe their event goals, and the platform automatically generates customized registration questions, collects participant responses, and intelligently recommends team assignments.
-
-The initial MVP was developed during the Google Developer Mac-a-Thon and later evolved into a React-based application.
-          </p>
-
-
-          <a
-            href="https://www.figma.com/proto/7JivzuENN1y7XwmeQQWdRb/INF2191-Design-Project-Tina-Lo?node-id=3165-2314&t=swRKfTg0TjaSbZhx-1&scaling=min-zoom&content-scaling=fixed&page-id=2729%3A2964&starting-point-node-id=3165%3A2314"
-            class="btn-custom btn-custom-xs mt-3"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            View UI Prototyping
-            <span aria-hidden="true">→</span>
-          </a>
-          <a
-            href="https://drive.google.com/drive/folders/11fX3PnT4FOt43flY53DGu5IPaHJCydIY?usp=drive_link"
-            class="btn-custom btn-custom-xs mt-3"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            View Design System / Component Library
-            <span aria-hidden="true">→</span>
-          </a>
-
-        </div>
-
-
-        <!-- RIGHT / PROJECT METADATA -->
-
-        <div class="col-lg-6">
-
-          <div class="project-meta-grid">
-
-
-            <!-- ROLE -->
-
-            <div class="project-meta-item">
-
-              <span class="project-meta-label">
-                My Role
-              </span>
-
-              <p>
-                UI Designer<br>
-                Full-stack Developer<br>
-              </p>
-
-            </div>
-
-
-            <!-- TIMELINE -->
-
-            <div class="project-meta-item">
-
-              <span class="project-meta-label">
-                Timeline
-              </span>
-
-              <p>
-                Jan – Apr 2025, refined application is still under development 
-              </p>
-
-            </div>
-
-
-            <!-- TEAM -->
-
-            <div class="project-meta-item">
-
-              <span class="project-meta-label">
-                Team
-              </span>
-
-              <p>
-                2 Developers <br> (including myself)<br>
-                
-              </p>
-
-            </div>
-
-            <!-- DOMAIN KNOWLEDGE -->
-
-            <div class="project-meta-item">
-
-              <span class="project-meta-label">
-                Key Contribution
-              </span>
-
-              <p>
-                UI Design, Figma Design System, Interactive Prototyping<br> AI Integration & Full Stack Development
-               
-              </p>
-
-            </div>
-
-
-            <!-- TECH STACK -->
-
-            <div class="project-meta-item project-meta-item--wide">
-
-              <span class="project-meta-label">
-                Tech Stack
-              </span>
-
-              <p>
-                React · Next.js · AppScript<br>
-                Bootstrap · Figma · Claude AI (next step)<br>
-              </p>
-
-            </div>
-
-
-          </div>
-
-        </div>
-
-
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<section class="development-process project-section--dark">
-  <section class="project-section feature-showcase">
+<article class="project-theme--teamup">
+  <section class="project-hero">
     <div class="container">
-
-      <div class="row justify-content-center text-center mb-4">
-        <div class="col-lg-8">
-          <p class="description">Product Experience</p>
-
-          <h2>
-            Project Status — Design Complete, Development in Progress
-          </h2>
-
-          <p>
-            The UI designs, interactive prototypes, and design system are available to explore while the web application continues to be developed. A functional demo will be added once it is ready.
-          </p>
-
+      <div class="project-hero-intro text-center">
+        <p class="description">AI Product Design · Design Systems · Full-stack Development</p>
+        <h1>TeamUp — From Hackathon MVP to Live AI</h1>
+        <p class="project-hero-tagline">Making it easier to find people to build with—through event-specific questions, thoughtful team recommendations, and room for human judgment.</p>
+        <div class="teamup-launch-panel">
+          <span class="teamup-status">Guest V1 · Live application</span>
+          <p>Explore AI-powered questionnaire generation and team matching with fictional responses. No account required.</p>
+          {% set showPrototype = true %}
           {% include "components/teamup-live-demo.njk" %}
+          <a class="teamup-credibility" href="https://devpost.com/software/team-up-ihbg0a" target="_blank" rel="noopener noreferrer">Winner — Best Gender Equality Hack <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
         </div>
       </div>
 
+      <div class="project-hero-visual project-hero--teamup">
+        <div class="hero-screen hero-screen--main">
+          <img src="/assets/images/TeamUp/2.5 Send Team Matching Result Notification Screen.jpg" alt="TeamUp Figma prototype for reviewing team results and preparing notifications">
+        </div>
+        <div class="hero-screen hero-screen--mobile">
+          <img src="/assets/images/TeamUp/1.1 Homepage Screen(RWD-Desktop).jpg" alt="TeamUp responsive homepage design shown in a narrow preview">
+        </div>
+        <div class="hero-screen hero-screen--feature">
+          <img src="/assets/images/TeamUp/1.2 Team-up Form Generation Screen.jpg" alt="TeamUp event-specific questionnaire generation design">
+        </div>
+      </div>
+      <p class="teamup-caption">Original Figma product designs. The public release currently supports the Guest journey; organizer publishing and notifications shown here are not publicly available.</p>
+
+      <div class="project-overview">
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-6">
+            <p class="description">About the Project</p>
+            <h2>Helping people take the first step toward a team.</h2>
+            <p class="project-overview-description">Team formation can start with an uncomfortable question: who should I approach? TeamUp explores a more approachable starting point, using an event's goals and participants' supplied interests to suggest people they could work with.</p>
+            <p>The project began as a collaborative Google Developer Mac-a-Thon MVP in 2025. In 2026, I independently expanded it through interface design, a reusable Figma system, and AI-assisted redevelopment, launching a public Next.js Guest Demo.</p>
+            <a href="https://drive.google.com/drive/folders/11fX3PnT4FOt43flY53DGu5IPaHJCydIY?usp=drive_link" class="teamup-resource" target="_blank" rel="noopener noreferrer">Explore the Design System / Component Library <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+          </div>
+          <div class="col-lg-6">
+            <div class="project-meta-grid">
+              <div class="project-meta-item"><span class="project-meta-label">My Role</span><p>UI Designer · Full-stack Developer<br>Independent redevelopment after the team MVP</p></div>
+              <div class="project-meta-item"><span class="project-meta-label">Timeline</span><p>2025 · Hackathon MVP & product design<br>2026 · Guest V1 release</p></div>
+              <div class="project-meta-item"><span class="project-meta-label">Contributors</span><p>Original MVP: two developers, including myself<br>Subsequent design & redevelopment: individual work</p></div>
+              <div class="project-meta-item"><span class="project-meta-label">Key Contribution</span><p>UI design, Figma components, responsive implementation, AI integration & release safeguards</p></div>
+              <div class="project-meta-item project-meta-item--wide"><span class="project-meta-label">Recognition</span><p><a class="teamup-resource" href="https://devpost.com/software/team-up-ihbg0a" target="_blank" rel="noopener noreferrer">Winner — Best Gender Equality Hack <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a><br>Google Developer Mac-a-Thon: Build with AI Edition, 2025<br>One of only four winning teams out of 206 competing teams.</p></div>
+              <div class="project-meta-item project-meta-item--wide"><span class="project-meta-label">Built With</span><p>Original MVP: Google Apps Script & Gemini<br>Guest V1: Next.js · React · TypeScript · Gemini · Upstash Redis · Vercel</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
-</section>
+
+  <section class="teamup-section teamup-section--soft" id="teamup-beginning" aria-labelledby="teamup-beginning-title">
+    <div class="container teamup-story-grid">
+      <div><p class="description">01 / The Beginning</p><h2 id="teamup-beginning-title">Google Developer Mac-a-Thon 2025</h2><span class="teamup-status">Winner — Best Gender Equality Hack</span></div>
+      <div class="teamup-prose"><p>Our two-developer team built an initial event-based team formation MVP using Google Apps Script and Gemini. The concept connected two AI workflows: generating event-specific questions and using participant responses to recommend teams.</p><p>The hackathon MVP and its original AI prompts were collaborative work. My later individual redevelopment builds on that shared starting point, with a more complete interface, explicit validation, and a bounded public demonstration.</p></div>
+    </div>
+  </section>
+
+  <section class="teamup-section" aria-labelledby="teamup-design-title">
+    <div class="container">
+      <div class="teamup-section-heading"><p class="description">02 / Designing Beyond the MVP</p><h2 id="teamup-design-title">Turn a promising interaction into a coherent journey.</h2><p>I extended the concept into high-fidelity Figma journeys and a reusable design system, then translated those foundations into responsive components. The experience makes room for people who may find approaching strangers challenging.</p></div>
+      <div class="teamup-card-grid">
+        <div class="teamup-card"><span class="teamup-card-number">01</span><h3>Start with the event</h3><p>Gemini generates five matching questions tailored to the event. Organizers can review, edit, reorder, add, or remove questions before a simulated publication.</p></div>
+        <div class="teamup-card"><span class="teamup-card-number">02</span><h3>Understand the recommendation</h3><p>Structured choices support deterministic matching. Validated terms from written answers can contribute to the same scoring engine, with clear AI or rule-based source labels.</p></div>
+        <div class="teamup-card"><span class="teamup-card-number">03</span><h3>Keep people in control</h3><p>Team insights explain the original recommendation. Manual changes and confirmation remain available, with original rationale clearly separated from adjusted assignments.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="teamup-section teamup-section--ink" aria-labelledby="teamup-build-title">
+    <div class="container teamup-story-grid">
+      <div><p class="description">03 / Bridging Design and Development</p><h2 id="teamup-build-title">From prototype to production.</h2></div>
+      <div class="teamup-prose"><p>I used AI-assisted development to implement the Figma direction in Next.js, React, TypeScript, and native CSS. Shared questionnaire models, components, and runtime validation connect the editing, matching, and review journeys.</p><p>Guest V1 combines Gemini questionnaire generation with semantic extraction and an existing deterministic matching algorithm. It does not claim that AI always improves a match or that suggested teams are scientifically validated.</p>
+        <div class="teamup-evidence"><strong>87 passing automated tests at the Guest V1 release</strong><p>Release verification also covered TypeScript, lint, production builds, responsive navigation, keyboard focus, matching source transparency, manual adjustment, and session persistence.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="teamup-section teamup-section--soft" aria-labelledby="teamup-reflection-title">
+    <div class="container teamup-story-grid">
+      <div><p class="description">04 / Reflection & Future Opportunities</p><h2 id="teamup-reflection-title">A useful AI experience needs clear boundaries.</h2></div>
+      <div class="teamup-prose"><p>Moving from a prototype to a public demo meant designing for provider failures as well as successful responses. The release uses server-only credentials, synthetic data disclosures, durable atomic quotas, a kill switch, and clearly labeled template or rule-based fallback.</p><p>The next opportunity is to evaluate the experience with participants and organizers before making claims about matching effectiveness. Persistent organizer workflows, real participant collection, and external email delivery remain outside the public Guest V1 release.</p></div>
+    </div>
+  </section>
+
+  <section class="teamup-section teamup-final" aria-labelledby="teamup-live-title">
+    <div class="container">
+      <div class="teamup-final-panel">
+        <p class="description">Product Evolution</p>
+        <h2 id="teamup-live-title">From hackathon MVP to a live AI-powered application.</h2>
+        <p>Try tailored questionnaire generation, team matching, and interactive team insights in the Guest Demo. Use fictional event details; no account is required.</p>
+        {% set showPrototype = false %}
+        {% include "components/teamup-live-demo.njk" %}
+        <p class="teamup-caption">Guest V1 · Simulated publication · No real participant collection or external emails</p>
+      </div>
+    </div>
+  </section>
+</article>
