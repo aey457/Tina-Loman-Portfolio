@@ -2,6 +2,7 @@
 title: TEAMUP Case Study
 permalink: /teamup/
 layout: layouts/base.njk
+liveDemoUrl: https://team-up-app-eta.vercel.app
 ---
 
 <!-- =====================================================
@@ -30,6 +31,8 @@ layout: layouts/base.njk
       <p class="project-hero-tagline">
         Designing and building an AI-powered team matching platform that reduced manual event coordination by automatically generating customized registration forms and matching participants based on skills, interests, and preferences.
       </p>
+
+      {% include "components/teamup-live-demo.njk" %}
 
     </div>
 
@@ -243,8 +246,11 @@ The initial MVP was developed during the Google Developer Mac-a-Thon and later e
           <p>
             The UI designs, interactive prototypes, and design system are available to explore while the web application continues to be developed. A functional demo will be added once it is ready.
           </p>
+
+          {% include "components/teamup-live-demo.njk" %}
         </div>
       </div>
 
- 
- 
+    </div>
+  </section>
+</section>
