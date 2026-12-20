@@ -200,7 +200,7 @@ body.dark-mode .btn-custom:hover { background-color: #3a3934; color: #fff; }
   top: 0;
   left: 0;
   bottom: 0;
-  z-index: 15;
+  z-index: 40;
   /* position: sticky; */
 }
 
@@ -215,7 +215,7 @@ body.dark-mode .btn-custom:hover { background-color: #3a3934; color: #fff; }
   bottom: 0;
   /* height: 100%; */
 
-  z-index: 1; /* 很低 */
+  z-index: 20;
   pointer-events: none; /* 純裝飾 */
 }
 
@@ -233,7 +233,7 @@ body.dark-mode .right-sidebar {
   flex-direction: column;
   /* margin-left: 80px; */
   position: relative;
-  z-index: 10;
+  z-index: auto;
 }
 
 main {
