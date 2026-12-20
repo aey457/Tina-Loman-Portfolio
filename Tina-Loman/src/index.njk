@@ -8,38 +8,38 @@ layout: layouts/base.njk
   <div class="home-hero-inner">
     <img class="home-profile" src="/assets/images/Tina_profile.jpg" alt="Portrait of Tina Lo" />
     <div class="home-intro">
-      <p class="home-eyebrow">Product Design Engineer</p>
-      <h1 id="home-title">Hi, I’m Tina Lo</h1>
-      <p class="home-tagline">I turn complex systems and human ideas into clear, thoughtful digital experiences—through product design, visual storytelling, and front-end craft.</p>
+      <p class="home-eyebrow" data-i18n="home.role">Product Design Engineer</p>
+      <h1 id="home-title" data-i18n="home.title">Hi, I’m Tina Lo</h1>
+      <p class="home-tagline" data-i18n="home.tagline">I turn complex systems and human ideas into clear, thoughtful digital experiences—through product design, visual storytelling, and front-end craft.</p>
       <div class="home-actions">
-        <a class="btn-custom btn-custom-xs" href="#selected-projects">See my projects</a>
-        <a class="btn-custom btn-custom-xs" href="mailto:contact@tinaloman.com">Contact me</a>
+        <a class="btn-custom btn-custom-xs" href="#selected-projects" data-i18n="home.seeProjects">See my projects</a>
+        <a class="btn-custom btn-custom-xs" href="mailto:contact@tinaloman.com" data-i18n="home.contact">Contact me</a>
       </div>
     </div>
   </div>
 </section>
 
-<nav class="project-filters" aria-label="Jump to projects by focus area">
-  <span class="project-filters-label">Explore by focus</span>
-  <a href="#project-ai">#AI Product</a>
-  <a href="#project-web-design">#Marketing Website</a>
-  <a href="#project-eleganza">#E-commerce</a>
-  <a href="#project-enterprise-ux">#EnterpriseUX</a>
+<nav class="project-filters" aria-label="Jump to projects by focus area" data-i18n-aria="home.focusLabel">
+  <span class="project-filters-label" data-i18n="home.focus">Explore by focus</span>
+  <a href="#project-ai" data-i18n="home.focusAI">#AI Product</a>
+  <a href="#project-web-design" data-i18n="home.focusWeb">#Marketing Website</a>
+  <a href="#project-eleganza" data-i18n="home.focusCommerce">#E-commerce</a>
+  <a href="#project-enterprise-ux" data-i18n="home.focusEnterprise">#EnterpriseUX</a>
 </nav>
 
 <section id="selected-projects" class="selected-projects" aria-labelledby="selected-projects-title">
   <div class="selected-projects-frame">
   <div class="section-heading">
-    <p class="home-eyebrow">Selected work</p>
-    <h2 id="selected-projects-title">Making complex systems and human ideas easier to use.</h2>
+    <p class="home-eyebrow" data-i18n="home.selected">Selected work</p>
+    <h2 id="selected-projects-title" data-i18n="home.selectedTitle">Making complex systems and human ideas easier to use.</h2>
   </div>
 
   <article class="project-feature project-feature--enterprise" id="project-enterprise-ux">
     <div class="project-copy">
       <p class="project-type">Enterprise UX · Digital Transformation · Accessible Design</p>
-      <h3>Modernizing Digital Planning Services</h3>
-      <p>Clarifying planning workflows across two client-facing portals within an Ontario public-sector modernization initiative.</p>
-      <a href="/owl/" class="btn-custom btn-custom-xs">Explore project</a>
+      <h3 data-i18n="home.owlTitle">Modernizing Digital Planning Services</h3>
+      <p data-i18n="home.owlDescription">Clarifying planning workflows across two client-facing portals within an Ontario public-sector modernization initiative.</p>
+      <a href="/owl/" class="btn-custom btn-custom-xs" data-i18n="home.explore">Explore project</a>
     </div>
     <a class="project-image" href="/owl/" aria-label="Explore the digital planning services project">
       <img src="/assets/images/OWL/Cases.png" alt="Case management interface for digital planning services" loading="lazy" />
@@ -55,19 +55,19 @@ layout: layouts/base.njk
     </a>
     <div class="project-copy">
       <p class="project-type">Web Design · UX Research · Conversion Strategy</p>
-      <h3>Neurofit — Designing for Trust and Conversion</h3>
-      <p>A healthcare website redesign that brings user needs, product value, and clear calls to action into one more coherent experience.</p>
-      <a href="/neurofit/" class="btn-custom btn-custom-xs">Explore project</a>
+      <h3 data-i18n="home.neurofitTitle">Neurofit — Designing for Trust and Conversion</h3>
+      <p data-i18n="home.neurofitDescription">A healthcare website redesign that brings user needs, product value, and clear calls to action into one more coherent experience.</p>
+      <a href="/neurofit/" class="btn-custom btn-custom-xs" data-i18n="home.explore">Explore project</a>
     </div>
   </article>
 
   <article class="project-feature project-feature--ink" id="project-ai">
     <div class="project-copy">
       <p class="project-type">AI Product · SaaS · UI Design & Development</p>
-      <h3>TeamUp — A SaaS concept for finding your team</h3>
-      <p>An AI-assisted team-matching concept shaped into a detailed interface and interactive web experience. I developed the product direction, designed the UI, and built a reusable design system and live demo.</p>
+      <h3 data-i18n="home.teamupTitle">TeamUp — A SaaS concept for finding your team</h3>
+      <p data-i18n="home.teamupDescription">An AI-assisted team-matching concept shaped into a detailed interface and interactive web experience. I developed the product direction, designed the UI, and built a reusable design system and live demo.</p>
       <p class="project-recognition">Google Developer Mac-a-Thon · Top 4 of 206 teams</p>
-      <a href="/teamup/" class="btn-custom btn-custom-xs">Explore project</a>
+      <a href="/teamup/" class="btn-custom btn-custom-xs" data-i18n="home.explore">Explore project</a>
     </div>
     <a class="project-image project-image--teamup" href="/teamup/" aria-label="Explore the TeamUp AI team-matching product">
       <img src="/assets/images/Team_up.png" alt="TeamUp AI-powered team-matching web application" loading="lazy" />
@@ -80,9 +80,9 @@ layout: layouts/base.njk
     </a>
     <div class="project-copy">
       <p class="project-type">Product Design · E-commerce · Full-stack Development</p>
-      <h3>Eleganza — Digitalizing Music Education</h3>
-      <p>A violin studio platform that brings a distinctive visual identity together with practical e-commerce and account-management journeys.</p>
-      <a href="/eleganza/" class="btn-custom btn-custom-xs">Explore project</a>
+      <h3 data-i18n="home.eleganzaTitle">Eleganza — Digitalizing Music Education</h3>
+      <p data-i18n="home.eleganzaDescription">A violin studio platform that brings a distinctive visual identity together with practical e-commerce and account-management journeys.</p>
+      <a href="/eleganza/" class="btn-custom btn-custom-xs" data-i18n="home.explore">Explore project</a>
     </div>
   </article>
 
@@ -91,15 +91,15 @@ layout: layouts/base.njk
 
 <section class="all-projects-band" aria-label="Browse the complete portfolio">
   <div class="all-projects-band-inner">
-    <p class="home-eyebrow">More ideas, more ways of working</p>
-    <h2>Explore the full collection.</h2>
-    <a class="btn-custom btn-custom-xs" href="/all-project/">See all projects</a>
+    <p class="home-eyebrow" data-i18n="home.moreKicker">More ideas, more ways of working</p>
+    <h2 data-i18n="home.moreTitle">Explore the full collection.</h2>
+    <a class="btn-custom btn-custom-xs" href="/all-project/" data-i18n="home.allProjects">See all projects</a>
   </div>
   <span class="all-projects-diamond" aria-hidden="true"></span>
 </section>
 
-<section class="home-principles" aria-label="My approach">
-  <article><h3>People first</h3><p>Designing clear, inclusive experiences around real needs.</p></article>
-  <article><h3>Systems thinking</h3><p>Connecting product decisions across journeys and platforms.</p></article>
-  <article><h3>Design meets code</h3><p>Bringing ideas to life through thoughtful implementation.</p></article>
+<section class="home-principles" aria-label="My approach" data-i18n-aria="home.approachLabel">
+  <article><h3 data-i18n="home.peopleTitle">People first</h3><p data-i18n="home.peopleText">Designing clear, inclusive experiences around real needs.</p></article>
+  <article><h3 data-i18n="home.systemsTitle">Systems thinking</h3><p data-i18n="home.systemsText">Connecting product decisions across journeys and platforms.</p></article>
+  <article><h3 data-i18n="home.codeTitle">Design meets code</h3><p data-i18n="home.codeText">Bringing ideas to life through thoughtful implementation.</p></article>
 </section>
