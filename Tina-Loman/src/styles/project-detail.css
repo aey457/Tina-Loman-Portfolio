@@ -194,7 +194,7 @@
 }
 .case-study-end__eyebrow,
 .case-study-end__next > span:first-child { margin: 0 0 .75rem; font-size: .72rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; opacity: .68; }
-.case-study-end__contact h2 { max-width: 16ch; margin: 0 0 1.25rem; font: 500 clamp(2.2rem, 4vw, 3.8rem)/1.08 var(--font-heading); letter-spacing: -.03em; }
+.case-study-end__contact h2 { max-width: 19ch; margin: 0 0 1.25rem; font: 500 clamp(1.8rem, 3vw, 2.6rem)/1.16 var(--font-heading); letter-spacing: -.025em; }
 .case-study-end__contact-link,
 .case-study-end__all { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .22em; }
 .case-study-end__navigation { display: grid; gap: 1.25rem; }

@@ -1,0 +1,209 @@
+/* Shared dark palette for long-form project pages. Loaded after project themes. */
+body.dark-mode main .project-hero:not(.project-hero--neurofit):not(.project-hero--teamup),
+body.dark-mode main .project-section:not(.project-section--dark),
+body.dark-mode main .teamup-section:not(.teamup-section--ink) {
+  background-color: #242421;
+  color: #f3f0e8;
+}
+
+body.dark-mode main .project-theme--teamup {
+  --tu-beige: #242421;
+  --tu-navy: #c5d0db;
+  --tu-hover: #dce4ec;
+  --tu-wenge: #f3f0e8;
+  --tu-alabaster: #302f2b;
+  --tu-ink: #f3f0e8;
+  color: #f3f0e8;
+  background: #242421;
+}
+
+body.dark-mode main .project-hero:not(.project-hero--neurofit):not(.project-hero--teamup) {
+  background-image: radial-gradient(circle at 82% 14%, rgba(197, 208, 219, .12), transparent 42%);
+}
+
+body.dark-mode main .project-meta-grid,
+body.dark-mode main .project-section:not(.project-section--dark) :is(
+  .project-meta-item,
+  .feature-detail-point,
+  .owl-results-learning,
+  .owl-results-deliverable,
+  .owl-impact-card,
+  .owl-quote-card,
+  .owl-comparison-item,
+  .nf-insight-card,
+  .nf-result-card,
+  .nf-rq-card,
+  .nf-finding,
+  .nf-evidence-card,
+  .nf-performance-card,
+  .teamup-card,
+  .teamup-final-panel
+) {
+  background-color: #302f2b;
+  color: #f3f0e8;
+  border-color: #625f56;
+}
+
+body.dark-mode main .project-section:not(.project-section--dark) :is(
+  [class*="card"], [class*="panel"], [class*="item"], [class*="box"],
+  [class*="content"], [class*="point"], [class*="note"], [class*="metric"],
+  [class*="visual"], [class*="stage"], [class*="objective"],
+  [class*="finding"], [class*="evidence"], [class*="step"],
+  [class*="iteration"], [class*="contribution"], [class*="flow"],
+  [class*="comparison"], [class*="callout"], [class*="quote"],
+  [class*="placeholder"], [class*="gallery"], [class*="detail"],
+  [class*="artifact"], [class*="figure"], [class*="recruitment"], [class*="limitations"]
+),
+body.dark-mode main .teamup-section:not(.teamup-section--ink) :is(
+  [class*="card"], [class*="panel"], [class*="item"], [class*="box"],
+  [class*="content"], [class*="point"], [class*="note"], [class*="metric"],
+  [class*="visual"], [class*="stage"], [class*="objective"],
+  [class*="finding"], [class*="evidence"], [class*="step"],
+  [class*="iteration"], [class*="contribution"], [class*="flow"],
+  [class*="comparison"], [class*="callout"], [class*="quote"],
+  [class*="placeholder"], [class*="gallery"], [class*="detail"],
+  [class*="artifact"], [class*="figure"], [class*="recruitment"], [class*="limitations"]
+) {
+  background-color: #302f2b;
+  color: #f3f0e8;
+  border-color: #625f56;
+}
+
+body.dark-mode main .project-hero :is(h1, h2, h3, p, .description),
+body.dark-mode main .project-section:not(.project-section--dark) :is(h2, h3, h4, p, li, figcaption, blockquote, dt, dd, .description, .screen-caption, .project-meta-label, .owl-results-kicker, .owl-quote-source, .owl-quote-category, .nf-testing-eyebrow, .teamup-caption),
+body.dark-mode main .teamup-section:not(.teamup-section--ink) :is(h2, h3, h4, p, li, figcaption, .description) {
+  color: #f3f0e8;
+}
+
+body.dark-mode main .teamup-section--soft,
+body.dark-mode main .teamup-final-panel,
+body.dark-mode main .project-section:not(.project-section--dark) :is(.owl-feedback-panel, .owl-usability, .owl-results, .nf-findings-section, .nf-evaluation-section) {
+  background-color: #242421;
+  color: #f3f0e8;
+}
+
+body.dark-mode main .teamup-section--soft .teamup-card,
+body.dark-mode main .teamup-final-panel {
+  background-image: none;
+}
+
+body.dark-mode main .project-section:not(.project-section--dark) a,
+body.dark-mode main .teamup-section:not(.teamup-section--ink) a {
+  color: #d7c2ff;
+  text-underline-offset: .2em;
+}
+body.dark-mode main .teamup-section:not(.teamup-section--ink) .teamup-resource,
+body.dark-mode main .teamup-section:not(.teamup-section--ink) .teamup-credibility {
+  color: #d7c2ff;
+}
+body.dark-mode main .project-theme--teamup :is(.teamup-resource, .teamup-credibility) {
+  color: #d7c2ff;
+}
+
+body.dark-mode main .project-section:not(.project-section--dark) button,
+body.dark-mode main .teamup-section:not(.teamup-section--ink) button {
+  border-color: #aaa397;
+  background-color: #302f2b;
+  color: #f3f0e8;
+}
+
+body.dark-mode main .owl-solutions :is(.description, .feature-development-intro) {
+  color: #d5d1c8;
+}
+
+body.dark-mode main .nf-ga4-indicators,
+body.dark-mode main .nf-ga4-indicator-list > li {
+  border-color: #625f56;
+  background: #302f2b;
+  color: #f3f0e8;
+}
+
+/* Neurofit uses a large, independently themed component library. Its section
+   wrappers and nested cards need explicit dark tokens because many declare
+   their own pastel surfaces and text colours. */
+body.dark-mode main .project-theme--neurofit {
+  color: #f3f0e8;
+}
+body.dark-mode main .project-theme--neurofit :is(
+  .nf-recruitment-section, .nf-ga4-limitations, .nf-learning-figure,
+  .nf-system-figure, .nf-testing-limitations, .nf-learning-note,
+  .nf-journey-annotation, .nf-journey-measurement,
+  .nf-performance-measurement, .nf-performance-intro,
+  .nf-journey-contribution, .nf-evidence-map, .nf-evidence-table,
+  .nf-synthesis-table, .nf-insight-card, .nf-result-card,
+  .nf-rq-card, .nf-finding, .nf-evidence-card, .nf-performance-card,
+  .nf-midfi-card, .nf-system-gallery, .nf-visual-guidelines,
+  .nf-execution-image-placeholder, .nf-execution-device-placeholder
+) {
+  background-color: #302f2b;
+  color: #f3f0e8;
+  border-color: #625f56;
+}
+body.dark-mode main .project-theme--neurofit :is(
+  h2, h3, h4, p, li, figcaption, strong, dt, dd, .nf-testing-eyebrow,
+  .nf-performance-number, .nf-performance-metric, .nf-journey-label
+) {
+  color: #f3f0e8;
+}
+body.dark-mode main .project-theme--neurofit a {
+  color: #d7c2ff;
+}
+
+/* TeamUp has its own palette, mapped to the portfolio's dark surfaces above. */
+body.dark-mode main .project-theme--teamup :is(h1, h2, h3, h4, p, li, span, strong) {
+  color: inherit;
+}
+body.dark-mode main .project-theme--teamup .teamup-status {
+  color: #f3f0e8;
+  background-color: #3a3934;
+}
+
+/* OWL's process cards use gradients and process labels outside paragraph text. */
+body.dark-mode main :is(.project-section--owl, .owl-design-approach) :is(.glass-card, .owl-artifact, .owl-results-status) {
+  background-color: #302f2b;
+  background-image: none;
+  color: #f3f0e8;
+  border-color: #625f56;
+}
+body.dark-mode main :is(.project-section--owl, .owl-design-approach) :is(.process-number, .process-label, .process-arrow, .owl-metric-year, .owl-metric-number) {
+  color: #e3dfd6;
+}
+body.dark-mode main .project-section--owl .project-overview,
+body.dark-mode main .project-section--owl .detail-section-image {
+  background-color: #242421;
+  color: #f3f0e8;
+}
+body.dark-mode main .project-section--owl .project-overview :is(h2, h3, h4, p, strong, span),
+body.dark-mode main .project-section--owl .detail-section-image :is(h2, h3, h4, p, strong, span) {
+  color: #f3f0e8;
+}
+
+/* Keep the long Neurofit journey and its measurement cards on dark surfaces. */
+body.dark-mode main .project-theme--neurofit .nf-learning-journey,
+body.dark-mode main .project-theme--neurofit .nf-performance-measurement {
+  background-color: #242421;
+  color: #f3f0e8;
+}
+body.dark-mode main .project-theme--neurofit :is(.nf-journey-media figure, .nf-performance-card, .nf-performance-note) {
+  background-color: #302f2b;
+  color: #f3f0e8;
+  border-color: #625f56;
+}
+body.dark-mode main .project-theme--neurofit .nf-performance-card :is(h4, p, .nf-performance-number, .nf-performance-metric) {
+  color: #f3f0e8;
+}
+
+body.dark-mode main .project-section--dark,
+body.dark-mode main .teamup-section--ink {
+  color: #f3f0e8;
+}
+
+body.dark-mode main .project-section--dark :is(h2, h3, h4, p, li, figcaption, a, .description),
+body.dark-mode main .teamup-section--ink :is(h2, h3, h4, p, li, a, .description) {
+  color: #f3f0e8;
+}
+
+body.dark-mode main .project-section--dark a,
+body.dark-mode main .teamup-section--ink a {
+  color: #d7c2ff;
+}

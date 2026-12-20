@@ -30,6 +30,7 @@
 {% if aboutPage %}
   <link rel="stylesheet" href="/styles/about.css">
 {% endif %}
+  <link rel="stylesheet" href="/styles/case-study-dark.css">
   <!-- Font CDN --> 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,12 +43,13 @@
     rel="stylesheet">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   {% include "components/Top_lang_bar.njk" %}
   <div class="page-wrapper">
     <div class="left-sidebar" aria-hidden="true"></div>
     <div class="main-wrapper">
       {% include "components/header.njk" %}
-      <main>
+      <main id="main-content" tabindex="-1">
         {{ content | safe }}
       </main>
       {% if caseStudy %}
@@ -75,7 +77,8 @@
 
       let savedTheme = null;
       try { savedTheme = localStorage.getItem("tina-portfolio-theme"); } catch {}
-      setTheme(savedTheme === "dark");
+      const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      setTheme(savedTheme ? savedTheme === "dark" : prefersDark);
 
       toggle.addEventListener("click", () => {
         const isDark = !document.body.classList.contains("dark-mode");

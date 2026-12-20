@@ -90,6 +90,24 @@ body {
   /* display: block; */
 }
 
+.skip-link {
+  position: fixed;
+  top: .5rem;
+  left: .5rem;
+  z-index: 1000;
+  padding: .7rem 1rem;
+  transform: translateY(-160%);
+  background: var(--color-bg);
+  color: var(--color-text);
+  border: 2px solid currentColor;
+}
+.skip-link:focus { transform: translateY(0); }
+:where(a, button, summary, input, select, textarea, [tabindex]):focus-visible {
+  outline: 3px solid var(--color-semantic-blue);
+  outline-offset: 3px;
+}
+main:focus { outline: none; }
+
 body {
   display: flex;
   flex-direction: column;
@@ -153,6 +171,7 @@ body.dark-mode .header {
   border-color: var(--color-secondary);
   color: var(--color-text);
 }
+body.dark-mode .skip-link { background: #f3f0e8; color: #151514; }
 body.dark-mode .navbar-nav .nav-link { color: var(--color-text); }
 body.dark-mode .site-footer { background-color: var(--color-semantic-brown); }
 body.dark-mode .btn-custom {
@@ -198,6 +217,12 @@ body.dark-mode .btn-custom:hover { background-color: #3a3934; color: #fff; }
 
   z-index: 1; /* 很低 */
   pointer-events: none; /* 純裝飾 */
+}
+
+body.dark-mode .left-sidebar,
+body.dark-mode .right-sidebar {
+  background-color: var(--color-primary);
+  border-color: var(--color-secondary);
 }
 
 .main-wrapper {
@@ -249,9 +274,10 @@ main {
 }
 
 .footer-invitation h2 {
-  max-width: 42rem;
-  margin-bottom: 1.5rem;
-  font: 500 clamp(1.6rem, 3.3vw, 2.7rem)/1.18 var(--font-heading);
+  max-width: 45rem;
+  margin-bottom: 1.25rem;
+  font: 400 clamp(1.15rem, 1.8vw, 1.55rem)/1.42 var(--font-heading);
+  letter-spacing: -.01em;
 }
 
 .footer-contact {
@@ -362,6 +388,15 @@ main {
 
 .btn-custom:active {
   transform: translateY(1px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
 }
 
 .diamond {

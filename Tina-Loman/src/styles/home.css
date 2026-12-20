@@ -96,14 +96,17 @@
 .project-feature--reverse { background: #f5f5f0; }
 .project-feature--ink {
   z-index: 20;
-  left: 50%;
   width: 100vw;
+  margin-left: calc(50% - 50vw);
+  box-sizing: border-box;
   padding-right: max(1.5rem, calc((100vw - 1000px) / 2));
   padding-left: max(1.5rem, calc((100vw - 1000px) / 2));
   background: var(--color-semantic-brown);
   color: #fff;
-  transform: translateX(-50%);
 }
+/* The fixed side rule sits above the content wrapper. Lower it only on the
+   homepage so full-bleed project bands can visually cover the left column. */
+body:has(.project-feature--ink) .left-sidebar { z-index: 1; }
 .project-feature--ink .project-type { color: #d6d4ce; }
 .project-feature--ink .project-image { background: #444; }
 .project-feature--ink .btn-custom { border-color: #fff; }
@@ -111,7 +114,7 @@
 .project-feature--eleganza { background: #fff; }
 .project-inspiration { font-size: .9rem !important; }
 .project-inspiration a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .18em; }
-.all-projects-band { position: relative; z-index: 20; display: grid; place-items: center; width: 100vw; min-height: 300px; margin-left: calc(50% - 50vw); overflow: hidden; padding: 4rem 1.5rem; background: var(--color-semantic-brown); color: #fff; text-align: center; }
+.all-projects-band { position: relative; z-index: 20; display: grid; place-items: center; box-sizing: border-box; width: 100vw; min-height: 300px; margin-left: calc(50% - 50vw); overflow: hidden; padding: 4rem 1.5rem; background: var(--color-semantic-brown); color: #fff; text-align: center; }
 .all-projects-band-inner { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 1rem; max-width: 650px; }
 .all-projects-band .home-eyebrow { color: #d6d4ce; }
 .all-projects-band h2 { margin: 0 0 .75rem; font-size: clamp(2.5rem, 5vw, 4rem); letter-spacing: -.035em; line-height: 1.05; }
@@ -135,6 +138,7 @@ body.dark-mode .project-feature--eleganza { background: var(--color-bg); color: 
 body.dark-mode .project-feature--ink { background: var(--color-semantic-brown); color: var(--color-text); }
 body.dark-mode .project-type,
 body.dark-mode .project-feature--ink .project-type { color: #c9c6bd; }
+body.dark-mode .home-eyebrow { color: #d5d1c8; }
 body.dark-mode .project-filters-label { color: #c9c6bd; }
 body.dark-mode .project-filters a { color: #e7e2d7; }
 body.dark-mode .selected-projects::before,
@@ -146,6 +150,7 @@ body.dark-mode .selected-projects::after { background: #68665f; }
 body.dark-mode .home-principles { background: #292824; color: var(--color-text); }
 body.dark-mode .all-projects-band { background: #10100f; }
 body.dark-mode .all-projects-band .home-eyebrow { color: #c9c6bd; }
+body.dark-mode .home-hero-diamond { border-color: rgba(243, 240, 232, .4); }
 
 @media (max-width: 767.98px) {
   .home-hero { padding: 3rem 1.25rem; }
