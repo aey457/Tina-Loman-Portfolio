@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Tina Lo monogram</title>
+  <path d="M32 3 61 32 32 61 3 32 32 3Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M13 19h38M23 19v27h8M41 19v27h9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" stroke-linejoin="miter"/>
+</svg>

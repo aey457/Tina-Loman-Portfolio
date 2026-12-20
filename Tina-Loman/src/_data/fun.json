@@ -1,0 +1,117 @@
+{
+  "categories": [
+    {
+      "id": "graphic-design",
+      "number": "01",
+      "eyebrow": "Visual communication",
+      "title": "Graphic Design",
+      "description": "Composition, symbolism, and craft—from ornamental pattern to surreal image-making.",
+      "items": [
+        {
+          "title": "Victorian Flora Series",
+          "type": "Pattern and product concepts",
+          "description": "Hand-drawn floral motifs bring Victorian ornament into a contemporary pattern collection.",
+          "image": "/assets/images/fun/victorian-flora.jpg",
+          "alt": "Victorian Flora Series pattern and product concepts in soft green, cream, and blue",
+          "year": "2022",
+          "tools": "Hand drawing and Adobe Illustrator",
+          "process": "Developed hand-drawn floral motifs into a repeat pattern for a collection of product concepts.",
+          "rationale": "Bringing Victorian ornament into a contemporary setting let me explore the meeting point of heritage, craft, and modern objects."
+        },
+        {
+          "title": "Aurora Experiment",
+          "type": "Magazine cover concept · 2022",
+          "description": "A personal exploration of colour and hope, inspired by the aurora and a turning point in my life.",
+          "image": "/assets/images/fun/aurora.jpg",
+          "alt": "Aurora magazine cover concept with luminous gradients against a deep blue night sky",
+          "tools": "Adobe Photoshop and Illustrator",
+          "medium": "A4 magazine-cover concept",
+          "rationale": "I used the aurora’s fleeting light as a way to express hope and courage through a difficult period."
+        },
+        {
+          "title": "Bust or Bust?",
+          "type": "Surreal graphic art · 2022",
+          "description": "Classical busts, mirrors, and dreamlike scenery form a playful reflection on ambition, idealism, and learning balance.",
+          "image": "/assets/images/fun/bust-or-bust.jpg",
+          "alt": "Surreal collage of a classical bust, roses, a mirror, and a moonlit landscape",
+          "tools": "Adobe Photoshop",
+          "medium": "13.33 × 20 in. digital composition",
+          "rationale": "A surreal play on the phrase “bust or bust” helped me reflect on ambition, idealism, and learning when to adjust an goal."
+        }
+      ]
+    },
+    {
+      "id": "fine-art",
+      "number": "02",
+      "eyebrow": "Personal practice",
+      "title": "Fine Art",
+      "description": "Handmade studies shaped by places, memory, and the pleasure of looking closely.",
+      "items": [
+        {
+          "title": "English Breakfast: Windsor",
+          "type": "Postcard series · 01 of 04",
+          "description": "A garden at Windsor Castle, drawn from the places that stayed with me after a formative trip to England.",
+          "image": "/assets/images/fun/english-breakfast-01.jpg",
+          "alt": "Watercolour postcard illustration of a garden at Windsor Castle",
+          "medium": "Watercolour and marker on Canson Lavis, 16K",
+          "rationale": "Named for my favourite tea and a 2015 language trip to London, this series keeps a turning point in my life close."
+        },
+        {
+          "title": "English Breakfast: Salisbury",
+          "type": "Postcard series · 02 of 04",
+          "description": "A cathedral framed by greenery, rendered in delicate washes and fine ink detail.",
+          "image": "/assets/images/fun/english-breakfast-postcard.jpg",
+          "alt": "Watercolour and ink illustration of Salisbury Cathedral framed by green trees",
+          "medium": "Watercolour and marker on Canson Lavis, 16K",
+          "rationale": "Part of a series inspired by my 2015 language trip to London and the places I remember from England."
+        },
+        {
+          "title": "English Breakfast: Brighton",
+          "type": "Postcard series · 03 of 04",
+          "description": "A seaside view of Brighton Palace Pier, with the open water and shoreline held in a compact travel sketch.",
+          "image": "/assets/images/fun/english-breakfast-03.jpg",
+          "alt": "Watercolour postcard illustration of Brighton Palace Pier and the sea",
+          "medium": "Watercolour and marker on Canson Lavis, 16K",
+          "rationale": "Part of a series inspired by my 2015 language trip to London and the places I remember from England."
+        },
+        {
+          "title": "English Breakfast: London",
+          "type": "Postcard series · 04 of 04",
+          "description": "Tower Bridge at night closes the set with a familiar London landmark in a quieter, atmospheric palette.",
+          "image": "/assets/images/fun/english-breakfast-04.jpg",
+          "alt": "Night-time watercolour postcard illustration of London’s Tower Bridge",
+          "medium": "Watercolour and marker on Canson Lavis, 16K",
+          "rationale": "Part of a series inspired by my 2015 language trip to London and the places I remember from England."
+        },
+        {
+          "title": "David with Bubble Wrap",
+          "type": "Charcoal study",
+          "description": "A tonal portrait of the classical sculpture, drawn with close attention to form and texture.",
+          "image": "/assets/images/fun/david-charcoal-study.jpeg",
+          "alt": "Charcoal pencil study of Michelangelo’s David with bubble wrap",
+          "medium": "Charcoal pencil on MBM, 4K"
+        }
+      ]
+    },
+    {
+      "id": "music-performance",
+      "number": "03",
+      "eyebrow": "Voice, keys, and interaction",
+      "title": "Music Performance",
+      "description": "Classical voice and harpsichord are part of how I listen, interpret, and build a sense of rhythm. This early solo experiment connects a vocal recording with a small interactive visual experience.",
+      "items": [
+        {
+          "title": "Tina’s Vocal Single with Mouse Interaction",
+          "type": "Solo vocal and interaction study · 2022",
+          "description": "I paired a classical vocal recording with sound-reactive visuals and a grid that changes as people move their mouse. This was an individual early experiment; later collaborative game UX work is a separate project.",
+          "visual": "sound",
+          "alt": "Decorative sound-wave motif representing an early interactive vocal performance study",
+          "year": "2022",
+          "tools": "vvvv",
+          "process": "An individual interaction design experiment pairing a classical vocal recording with responsive sound-wave visuals, an animated portrait, and mouse-reactive colour blocks.",
+          "rationale": "I explored how colour, shape, sound, and interaction could help express the character of “Pamir, My Lovely Homeland.”"
+        }
+      ]
+    }
+  ]
+}

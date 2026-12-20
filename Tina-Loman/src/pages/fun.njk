@@ -1,0 +1,64 @@
+---
+title: Fun | Tina Lo
+permalink: /fun/
+layout: layouts/base.njk
+funPage: true
+---
+
+<section class="fun-hero" aria-labelledby="fun-title">
+  <p class="fun-kicker">Outside the interface</p>
+  <h1 id="fun-title">A few other things I love.</h1>
+  <p>Design is one part of how I see the world. Art and music give me other ways to notice detail, build feeling, and tell a story.</p>
+</section>
+
+<nav class="fun-anchor-nav" aria-label="Jump to a creative practice">
+  {% for category in fun.categories %}
+  <a href="#{{ category.id }}">{{ category.title }} <span aria-hidden="true">↘</span></a>
+  {% endfor %}
+</nav>
+
+<div class="fun-sections">
+  {% for category in fun.categories %}
+  <section class="fun-section" id="{{ category.id }}" aria-labelledby="{{ category.id }}-title">
+    <p class="fun-index">{{ category.number }} / {{ category.eyebrow }}</p>
+    <div class="fun-section-heading">
+      <h2 id="{{ category.id }}-title">{{ category.title }}</h2>
+      <p>{{ category.description }}</p>
+    </div>
+    <div class="fun-gallery">
+      {% for item in category.items %}
+      <article class="fun-card">
+        {% if item.image %}
+        <div class="fun-card-media"><img src="{{ item.image }}" alt="{{ item.alt }}" loading="lazy" /></div>
+        {% elif item.visual == "sound" %}
+        <div class="fun-card-media fun-sound-visual" role="img" aria-label="{{ item.alt }}"><span aria-hidden="true"></span></div>
+        {% endif %}
+        <div class="fun-card-copy">
+          <p class="fun-card-type">{{ item.type }}</p>
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.description }}</p>
+          {% if item.year or item.tools or item.medium or item.process or item.rationale %}
+          <details class="fun-details">
+            <summary>More about this work</summary>
+            <dl>
+              {% if item.year %}<div><dt>Year</dt><dd>{{ item.year }}</dd></div>{% endif %}
+              {% if item.tools %}<div><dt>Tools</dt><dd>{{ item.tools }}</dd></div>{% endif %}
+              {% if item.medium %}<div><dt>Medium</dt><dd>{{ item.medium }}</dd></div>{% endif %}
+              {% if item.process %}<div><dt>Process</dt><dd>{{ item.process }}</dd></div>{% endif %}
+              {% if item.rationale %}<div><dt>Design rationale</dt><dd>{{ item.rationale }}</dd></div>{% endif %}
+            </dl>
+          </details>
+          {% endif %}
+          {% if item.youtube %}<a class="fun-video-link" href="{{ item.youtube }}" target="_blank" rel="noopener noreferrer">Watch the performance <span class="visually-hidden">(opens in a new tab)</span> ↗</a>{% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+</div>
+
+<section class="fun-endnote" aria-label="Return to projects">
+  <p>Curious about the work I do every day?</p>
+  <a class="btn-custom btn-custom-xs" href="/all-project/">Explore my projects</a>
+</section>

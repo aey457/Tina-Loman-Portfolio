@@ -1,47 +1,40 @@
-<div class="page-wrapper">
-  <div class="left-sidebar"></div>
+<header class="header">
+  <nav class="navbar navbar-expand-md main-header" aria-label="Main navigation">
+    <div class="container-fluid">
+      <a class="header-brand" href="/" aria-label="Tina Lo — Home">
+        <img class="brand-mark" src="/assets/images/tl-mark.svg" alt="" width="48" height="48" />
+        <span class="brand-wordmark">
+          <span class="navbar-brand">Tina Lo</span>
+          <span class="brand-subtitle">Product Design Engineer</span>
+        </span>
+      </a>
 
-  <div class="main-wrapper">
-    <header class="header">
-      <nav class="navbar navbar-expand-md main-header">
-        <div class="container-fluid">
-          <a class="header-brand" href="/" aria-label="Tina Lo — Home">
-            <span class="navbar-brand">Tina Lo</span>
-            <span class="brand-subtitle">Product Design Engineer</span>
-          </a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNav"
+        aria-controls="mainNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
 
-          <button
-            class="navbar-toggler"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#mainNav"
-          >
-            <span class="navbar-toggler-icon"></span>
-          </button>
-
-          <div class="collapse navbar-collapse" id="mainNav">
-            <ul class="navbar-nav mb-2 mb-md-0">
-              <li class="nav-item"><a class="nav-link" href="">All project</a></li>
-              <li class="nav-item"><a class="nav-link" href="">About</a></li>
-              <li class="nav-item"><a class="nav-link" href="https://drive.google.com/file/d/1E7S2KH6AQIDROMmCjF2tkua90IfoDMoT/view?usp=drive_link">Resume</a></li>
-              <li class="nav-item"><a class="nav-link" href="mailto:contact@tinaloman.com">Contact</a></li>
-              <li class="nav-item"><a class="nav-link" href="">Fun</a></li>
-              <li class="nav-item">
-                <button id="darkModeToggle" class="nav-link btn btn-link">🌙</button>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </nav>
-    </header>
-  </div> <!-- ✅ main-wrapper -->
-
-  <div class="right-sidebar"></div>
-</div> <!-- ✅ page-wrapper -->
-
-
-
-
-
-
-
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mb-2 mb-md-0">
+          <li class="nav-item"><a class="nav-link" href="/all-project/">All projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="/about/">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="/fun/">Fun</a></li>
+          <li class="nav-item"><a class="nav-link" href="https://drive.google.com/file/d/1nMdfs97k6lrQCgkcApLZMh_Zex3Yd2CL/view?usp=sharing" target="_blank" rel="noopener noreferrer">Resume<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li class="nav-item"><a class="nav-link" href="mailto:contact@tinaloman.com">Contact</a></li>
+          <li class="nav-item">
+            <button class="theme-toggle nav-link" id="darkModeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+              <span aria-hidden="true">☾</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
