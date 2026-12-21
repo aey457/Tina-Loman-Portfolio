@@ -84,9 +84,44 @@
       number.className = "case-section-nav__number";
       number.textContent = String(index + 1).padStart(2, "0");
       label.className = "case-section-nav__label";
-      label.textContent = heading.textContent.trim();
+      const sectionLabel = section.querySelector(".description, .section-eyebrow, .section-number, .feature-detail-number");
+      const rawLabel = sectionLabel?.textContent.trim().replace(/^\d+\s*\/\s*/, "").replace(/\s+/g, " ");
+      const simplifyLabel = (value) => {
+        if (!value) return "";
+        const normalized = value.toLowerCase();
+        const shortcuts = [
+          [/overview|about the project/, "Overview"],
+          [/challenge|problem/, "Challenge"],
+          [/beginning/, "Beginning"],
+          [/research.*finding/, "Findings"],
+          [/research|discovery/, "Discovery"],
+          [/design strategy/, "Design Strategy"],
+          [/information architecture/, "Information Architecture"],
+          [/data dictionary|database/, "Data Design"],
+          [/technical architecture|architecture/, "Architecture"],
+          [/ui design|design response/, "UI Design"],
+          [/feature development|development/, "Development"],
+          [/conversion strategy|learning journey/, "Conversion Journey"],
+          [/evaluation|trade-offs/, "Evaluation"],
+          [/design solutions/, "Design Solutions"],
+          [/usability|testing/, "Usability"],
+          [/iteration/, "Iteration"],
+          [/outcomes|impact/, "Outcomes"],
+          [/release boundaries|next steps/, "Next Steps"],
+          [/product evolution/, "Product Evolution"],
+          [/connected experience|product experience/, "Experience"],
+          [/bridging design and development/, "Build"],
+        ];
+        const match = shortcuts.find(([pattern]) => pattern.test(normalized));
+        if (match) return match[1];
+        return value.split(/\s*[&·]\s*/)[0].replace(/^(project|product|key)\s+/i, "").trim();
+      };
+      const conciseLabel = simplifyLabel(rawLabel);
+      const fullHeading = heading.textContent.trim().replace(/\s+/g, " ");
+      label.textContent = conciseLabel || fullHeading;
       link.href = `#${section.id}`;
-      link.setAttribute("aria-label", `${number.textContent}. ${label.textContent}`);
+      link.setAttribute("aria-label", `${number.textContent}. ${fullHeading}`);
+      link.title = fullHeading;
       link.append(number, label);
       item.append(link);
       list.append(item);

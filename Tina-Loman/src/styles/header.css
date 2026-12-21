@@ -5,7 +5,7 @@
 .header {
   position: sticky;
   top: var(--top-lang-bar, 40px);
-  margin-left: 80px;
+  margin-left: var(--side-column-width, 80px);
   z-index: 30;
   background-color: #fff;
   border-bottom: 1px solid #000;

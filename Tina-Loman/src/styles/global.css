@@ -1,5 +1,6 @@
 :root {
   --top-lang-bar: 36px;
+  --side-column-width: 80px;
   --font-heading: "Playfair Display", serif;
   /* --font-heading: "Neue Haas Grotesk display pro", sans-serif; */
   --font-body: "Noto Sans", system-ui, -apple-system, sans-serif;
@@ -192,7 +193,7 @@ body.dark-mode .btn-custom:hover { background-color: #3a3934; color: #fff; }
 }
 
 .left-sidebar {
-  width: 80px;
+  width: var(--side-column-width);
   background-color: #ffffff;
   border-right: 1px solid #000000;
 
@@ -205,13 +206,13 @@ body.dark-mode .btn-custom:hover { background-color: #3a3934; color: #fff; }
 }
 
 .right-sidebar {
-  width: 80px;
+  width: var(--side-column-width);
   background-color: #ffffff;
   border-left: 1px solid #000000;
   position: fixed;
   top: 0;
   right: 0;
-  width: 80px;
+  width: var(--side-column-width);
   bottom: 0;
   /* height: 100%; */
 
@@ -234,6 +235,19 @@ body.dark-mode .right-sidebar {
   /* margin-left: 80px; */
   position: relative;
   z-index: auto;
+}
+
+@media (min-width: 768px) and (max-width: 1199.98px) {
+  :root { --side-column-width: clamp(18px, 2.5vw, 30px); }
+
+  /* Keep full-width section backgrounds while giving their content room to breathe. */
+  #main-content .container:not(.container-fluid) {
+    padding-inline: clamp(1rem, 2.5vw, 1.75rem);
+  }
+}
+
+@media (max-width: 767.98px) {
+  :root { --side-column-width: 0px; }
 }
 
 main {
