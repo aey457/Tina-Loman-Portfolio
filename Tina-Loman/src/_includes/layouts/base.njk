@@ -42,7 +42,7 @@
     &display=swap"
     rel="stylesheet">
 </head>
-<body>
+<body id="page-top">
   <a class="skip-link" href="#main-content">Skip to main content</a>
   {% include "components/Top_lang_bar.njk" %}
   <div class="page-wrapper">
@@ -50,6 +50,13 @@
     <div class="main-wrapper">
       {% include "components/header.njk" %}
       <main id="main-content" tabindex="-1">
+        {% if caseStudy %}
+          <nav class="case-section-nav" aria-label="On this page" data-i18n-aria="case.navLabel" hidden>
+            <p class="case-section-nav__title" data-i18n="case.navTitle">On this page</p>
+            <ol class="case-section-nav__list"></ol>
+            <a class="case-section-nav__top" href="#page-top" data-i18n="common.backToTop">Back to top</a>
+          </nav>
+        {% endif %}
         {{ content | safe }}
       </main>
       {% if caseStudy %}
