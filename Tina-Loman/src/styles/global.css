@@ -327,11 +327,12 @@ main {
 .footer-meta {
   justify-self: end;
   text-align: right;
-  font-size: .8rem;
+  font-size: .72rem;
   line-height: 1.6;
 }
 
 .footer-meta p { margin: 0 0 .55rem; }
+.footer-meta > p:nth-child(2) { font-size: .68rem; opacity: .78; }
 
 .site-inspiration {
   margin: 1.15rem 0 0;

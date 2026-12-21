@@ -954,7 +954,12 @@
     ", then connected it with": ", puis je l’ai relié à",
     "Google Developer Mac-a-Thon · Top 4 of 206 teams": "Google Developer Mac-a-Thon · Parmi les 4 meilleures équipes sur 206",
     "I’m Tina Lo, a Product Design Engineer based in Toronto and Montréal. I connect product logic, interaction design, visual storytelling, and front-end development to make digital experiences easier to understand, use, and remember.": "Je suis Tina Lo, ingénieure en conception de produits numériques à Toronto et Montréal. Je relie la logique produit, la conception d’interactions, la narration visuelle et le développement front-end pour créer des expériences numériques faciles à comprendre, à utiliser et à retenir.",
-    "with Sign up Call-to-action(CTA) buttons in many places on a single webpage ·": "avec de nombreux appels à l’action « Sign up » sur une même page ·"
+    "with Sign up Call-to-action(CTA) buttons in many places on a single webpage ·": "avec de nombreux appels à l’action « Sign up » sur une même page ·",
+    "Portfolio notes": "Notes sur le portfolio",
+    "Designed and built as one system.": "Conçu et développé comme un système cohérent.",
+    "The site is built with Eleventy and Nunjucks, with custom CSS and JavaScript for responsive layouts, language switching, and small interactions.": "Le site est réalisé avec Eleventy et Nunjucks, ainsi qu’avec du CSS et du JavaScript personnalisés pour les mises en page adaptatives, le changement de langue et les micro-interactions.",
+    "Each case study keeps its own product design language inside a shared portfolio framework.": "Chaque étude de cas garde son propre langage de conception produit au sein d’un cadre commun.",
+    "Eleventy · Nunjucks · CSS · JavaScript": "Eleventy · Nunjucks · CSS · JavaScript"
   },
   "attributes": {
     "Skip to main content": "Aller au contenu principal",

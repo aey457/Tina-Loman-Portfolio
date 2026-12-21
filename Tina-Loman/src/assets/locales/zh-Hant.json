@@ -952,7 +952,12 @@
     "Victorian Flora Series pattern and product concepts in soft green, cream, and blue": "維多利亞花卉系列圖樣與產品概念，採柔和綠、奶油與藍色",
     "Watercolour and ink illustration of Salisbury Cathedral framed by green trees": "綠樹環繞索爾茲伯里大教堂的水彩墨線插畫",
     "Watercolour postcard illustration of Brighton Palace Pier and the sea": "布萊頓碼頭與海景水彩明信片插畫",
-    "Watercolour postcard illustration of a garden at Windsor Castle": "溫莎城堡花園水彩明信片插畫"
+    "Watercolour postcard illustration of a garden at Windsor Castle": "溫莎城堡花園水彩明信片插畫",
+    "Portfolio notes": "作品集建構筆記",
+    "Designed and built as one system.": "以同一套設計系統構思並實作。",
+    "The site is built with Eleventy and Nunjucks, with custom CSS and JavaScript for responsive layouts, language switching, and small interactions.": "本網站以 Eleventy 和 Nunjucks 建構，並使用客製 CSS 與 JavaScript 實作響應式版面、語言切換和微互動。",
+    "Each case study keeps its own product design language inside a shared portfolio framework.": "每個案例都保留自己的產品設計語彙，同時融入共用的作品集架構。",
+    "Eleventy · Nunjucks · CSS · JavaScript": "Eleventy · Nunjucks · CSS · JavaScript"
   },
   "attributes": {
     "TeamUp Figma prototype for reviewing team results and preparing notifications": "TeamUp Figma 原型：檢視團隊結果並準備通知",

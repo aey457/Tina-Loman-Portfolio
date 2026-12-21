@@ -952,7 +952,12 @@
     "Victorian Flora Series pattern and product concepts in soft green, cream, and blue": "Muster- und Produktkonzepte der Viktorianischen Flora-Serie in sanftem Grün, Creme und Blau",
     "Watercolour and ink illustration of Salisbury Cathedral framed by green trees": "Aquarell- und Tuscheillustration der von grünen Bäumen gerahmten Kathedrale von Salisbury",
     "Watercolour postcard illustration of Brighton Palace Pier and the sea": "Aquarell-Postkartenillustration des Brighton Palace Pier und des Meeres",
-    "Watercolour postcard illustration of a garden at Windsor Castle": "Aquarell-Postkartenillustration eines Gartens von Windsor Castle"
+    "Watercolour postcard illustration of a garden at Windsor Castle": "Aquarell-Postkartenillustration eines Gartens von Windsor Castle",
+    "Portfolio notes": "Über dieses Portfolio",
+    "Designed and built as one system.": "Als zusammenhängendes System gestaltet und entwickelt.",
+    "The site is built with Eleventy and Nunjucks, with custom CSS and JavaScript for responsive layouts, language switching, and small interactions.": "Die Website wurde mit Eleventy und Nunjucks sowie individuellem CSS und JavaScript für responsive Layouts, Sprachwechsel und kleine Interaktionen erstellt.",
+    "Each case study keeps its own product design language inside a shared portfolio framework.": "Jede Fallstudie behält ihre eigene Produktsprache innerhalb eines gemeinsamen Portfolio-Systems.",
+    "Eleventy · Nunjucks · CSS · JavaScript": "Eleventy · Nunjucks · CSS · JavaScript"
   },
   "attributes": {
     "TeamUp Figma prototype for reviewing team results and preparing notifications": "TeamUp-Figma-Prototyp: Teamergebnisse prüfen und Benachrichtigungen vorbereiten",
